@@ -1,0 +1,71 @@
+groups:
+  - name: vin-day28-recording
+    interval: 15s
+    rules:
+      - record: day28:agent_chat_availability:ratio_rate1h
+        expr: >
+          sum(increase(day28_agent_chats_total{outcome!="error"}[1h]))
+          /
+          clamp_min(sum(increase(day28_agent_chats_total[1h])), 1)
+
+      - record: day28:agent_chat_latency_p95:5m
+        expr: >
+          histogram_quantile(
+            0.95,
+            sum(rate(day28_agent_chat_seconds_bucket[5m])) by (le)
+          )
+
+  - name: vin-day28-alerts
+    interval: 15s
+    rules:
+      - alert: AgentAvailabilityLow
+        expr: >
+          day28:agent_chat_availability:ratio_rate1h < 0.99
+          and sum(increase(day28_agent_chats_total[1h])) >= 10
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Agent chat availability below 99% over 1h"
+          description: "Availability is {{ $value | humanizePercentage }} with >= 10 chats/hour."
+
+      - alert: AgentLatencyHigh
+        expr: >
+          day28:agent_chat_latency_p95:5m > 20
+          and sum(increase(day28_agent_chat_seconds_count[5m])) >= 5
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Agent chat p95 latency > 20s over 5m"
+          description: "Current p95 latency is {{ $value }}s."
+
+      - alert: PipelineStalled
+        expr: >
+          sum(increase(day28_pipeline_steps_total{step="bronze",outcome="ok"}[15m])) == 0
+          or absent(day28_pipeline_steps_total{step="bronze",outcome="ok"})
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Pipeline bronze heartbeat stalled (no ok bronze run in 15m)"
+          description: "Bronze step has not succeeded in the last 15 minutes."
+
+      - alert: PipelineErrors
+        expr: >
+          sum(increase(day28_pipeline_steps_total{outcome=~"error|failed"}[10m])) > 0
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Pipeline step errors/contract failures detected in last 10m"
+          description: "{{ $value }} pipeline step failures recorded."
+
+      - alert: ScrapeDown
+        expr: up == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Prometheus target {{ $labels.job }} is down"
+          description: "Target {{ $labels.instance }} (job={{ $labels.job }}) has been unreachable for 1m."

@@ -1,0 +1,10 @@
+apiVersion: 1
+providers:
+  - name: vin-day28
+    orgId: 1
+    folder: Vin Day28
+    type: file
+    disableDeletion: false
+    updateIntervalSeconds: 30
+    options:
+      path: /var/lib/grafana/dashboards
