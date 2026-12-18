@@ -1,0 +1,2882 @@
+[
+  {
+    "account_id": "C-1156",
+    "id": "R-10001",
+    "idempotency_key": "seed-req-10001-C-1156",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 334000000,
+    "status": "approved",
+    "updated_at": "2026-02-08T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1135",
+    "id": "R-10002",
+    "idempotency_key": "seed-req-10002-C-1135",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 744000000,
+    "status": "submitted",
+    "updated_at": "2026-02-19T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1012",
+    "id": "R-10003",
+    "idempotency_key": "seed-req-10003-C-1012",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 392000000,
+    "status": "submitted",
+    "updated_at": "2026-03-03T13:00:00+00:00"
+  },
+  {
+    "account_id": "C-1194",
+    "id": "R-10004",
+    "idempotency_key": "seed-req-10004-C-1194",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 164000000,
+    "status": "rejected",
+    "updated_at": "2026-03-23T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1160",
+    "id": "R-10005",
+    "idempotency_key": "seed-req-10005-C-1160",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1794000000,
+    "status": "approved",
+    "updated_at": "2026-03-29T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1038",
+    "id": "R-10006",
+    "idempotency_key": "seed-req-10006-C-1038",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1935000000,
+    "status": "approved",
+    "updated_at": "2026-02-19T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1070",
+    "id": "R-10007",
+    "idempotency_key": "seed-req-10007-C-1070",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1155000000,
+    "status": "rejected",
+    "updated_at": "2026-03-19T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1103",
+    "id": "R-10008",
+    "idempotency_key": "seed-req-10008-C-1103",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 308000000,
+    "status": "submitted",
+    "updated_at": "2026-01-06T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1023",
+    "id": "R-10009",
+    "idempotency_key": "seed-req-10009-C-1023",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-02-05T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1041",
+    "id": "R-10010",
+    "idempotency_key": "seed-req-10010-C-1041",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 247000000,
+    "status": "rejected",
+    "updated_at": "2026-02-12T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1216",
+    "id": "R-10011",
+    "idempotency_key": "seed-req-10011-C-1216",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 365000000,
+    "status": "submitted",
+    "updated_at": "2026-03-29T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1118",
+    "id": "R-10012",
+    "idempotency_key": "seed-req-10012-C-1118",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1955000000,
+    "status": "rejected",
+    "updated_at": "2026-04-08T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1200",
+    "id": "R-10013",
+    "idempotency_key": "seed-req-10013-C-1200",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 343000000,
+    "status": "submitted",
+    "updated_at": "2026-03-30T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1100",
+    "id": "R-10014",
+    "idempotency_key": "seed-req-10014-C-1100",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 3392000000,
+    "status": "submitted",
+    "updated_at": "2026-03-05T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1029",
+    "id": "R-10015",
+    "idempotency_key": "seed-req-10015-C-1029",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 201000000,
+    "status": "approved",
+    "updated_at": "2026-02-21T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1140",
+    "id": "R-10016",
+    "idempotency_key": "seed-req-10016-C-1140",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 369000000,
+    "status": "submitted",
+    "updated_at": "2026-01-24T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1215",
+    "id": "R-10017",
+    "idempotency_key": "seed-req-10017-C-1215",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 342000000,
+    "status": "submitted",
+    "updated_at": "2026-02-20T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1218",
+    "id": "R-10018",
+    "idempotency_key": "seed-req-10018-C-1218",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 3089000000,
+    "status": "approved",
+    "updated_at": "2026-03-22T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1034",
+    "id": "R-10019",
+    "idempotency_key": "seed-req-10019-C-1034",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 391000000,
+    "status": "approved",
+    "updated_at": "2026-03-04T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1137",
+    "id": "R-10020",
+    "idempotency_key": "seed-req-10020-C-1137",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-01-03T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1087",
+    "id": "R-10021",
+    "idempotency_key": "seed-req-10021-C-1087",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 286000000,
+    "status": "approved",
+    "updated_at": "2026-04-04T10:00:00+00:00"
+  },
+  {
+    "account_id": "C-1095",
+    "id": "R-10022",
+    "idempotency_key": "seed-req-10022-C-1095",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 373000000,
+    "status": "approved",
+    "updated_at": "2026-04-18T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1060",
+    "id": "R-10023",
+    "idempotency_key": "seed-req-10023-C-1060",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 165000000,
+    "status": "approved",
+    "updated_at": "2026-03-16T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1095",
+    "id": "R-10024",
+    "idempotency_key": "seed-req-10024-C-1095",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 328000000,
+    "status": "approved",
+    "updated_at": "2026-04-03T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1058",
+    "id": "R-10025",
+    "idempotency_key": "seed-req-10025-C-1058",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 392000000,
+    "status": "approved",
+    "updated_at": "2026-01-31T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1088",
+    "id": "R-10026",
+    "idempotency_key": "seed-req-10026-C-1088",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 892000000,
+    "status": "approved",
+    "updated_at": "2026-02-21T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1103",
+    "id": "R-10027",
+    "idempotency_key": "seed-req-10027-C-1103",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 394000000,
+    "status": "approved",
+    "updated_at": "2026-03-23T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1086",
+    "id": "R-10028",
+    "idempotency_key": "seed-req-10028-C-1086",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1768000000,
+    "status": "submitted",
+    "updated_at": "2026-04-10T13:00:00+00:00"
+  },
+  {
+    "account_id": "C-1136",
+    "id": "R-10029",
+    "idempotency_key": "seed-req-10029-C-1136",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 385000000,
+    "status": "approved",
+    "updated_at": "2026-03-10T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1134",
+    "id": "R-10030",
+    "idempotency_key": "seed-req-10030-C-1134",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-04-19T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1030",
+    "id": "R-10031",
+    "idempotency_key": "seed-req-10031-C-1030",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 182000000,
+    "status": "submitted",
+    "updated_at": "2026-01-14T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1016",
+    "id": "R-10032",
+    "idempotency_key": "seed-req-10032-C-1016",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 309000000,
+    "status": "submitted",
+    "updated_at": "2026-04-19T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1206",
+    "id": "R-10033",
+    "idempotency_key": "seed-req-10033-C-1206",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1599000000,
+    "status": "approved",
+    "updated_at": "2026-04-15T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1090",
+    "id": "R-10034",
+    "idempotency_key": "seed-req-10034-C-1090",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 329000000,
+    "status": "submitted",
+    "updated_at": "2026-01-22T19:00:00+00:00"
+  },
+  {
+    "account_id": "C-1025",
+    "id": "R-10035",
+    "idempotency_key": "seed-req-10035-C-1025",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 306000000,
+    "status": "submitted",
+    "updated_at": "2026-01-21T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1050",
+    "id": "R-10036",
+    "idempotency_key": "seed-req-10036-C-1050",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1490000000,
+    "status": "submitted",
+    "updated_at": "2026-02-05T13:00:00+00:00"
+  },
+  {
+    "account_id": "C-1023",
+    "id": "R-10037",
+    "idempotency_key": "seed-req-10037-C-1023",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-01-11T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1160",
+    "id": "R-10038",
+    "idempotency_key": "seed-req-10038-C-1160",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1715000000,
+    "status": "submitted",
+    "updated_at": "2026-01-19T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1179",
+    "id": "R-10039",
+    "idempotency_key": "seed-req-10039-C-1179",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1884000000,
+    "status": "approved",
+    "updated_at": "2026-04-13T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1028",
+    "id": "R-10040",
+    "idempotency_key": "seed-req-10040-C-1028",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1811000000,
+    "status": "approved",
+    "updated_at": "2026-03-19T10:00:00+00:00"
+  },
+  {
+    "account_id": "C-1220",
+    "id": "R-10041",
+    "idempotency_key": "seed-req-10041-C-1220",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 400000000,
+    "status": "rejected",
+    "updated_at": "2026-04-04T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1176",
+    "id": "R-10042",
+    "idempotency_key": "seed-req-10042-C-1176",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 340000000,
+    "status": "approved",
+    "updated_at": "2026-03-16T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1192",
+    "id": "R-10043",
+    "idempotency_key": "seed-req-10043-C-1192",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 79000000,
+    "status": "approved",
+    "updated_at": "2026-04-05T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1061",
+    "id": "R-10044",
+    "idempotency_key": "seed-req-10044-C-1061",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-02-01T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1134",
+    "id": "R-10045",
+    "idempotency_key": "seed-req-10045-C-1134",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-03-29T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1028",
+    "id": "R-10046",
+    "idempotency_key": "seed-req-10046-C-1028",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1429000000,
+    "status": "approved",
+    "updated_at": "2026-01-31T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1013",
+    "id": "R-10047",
+    "idempotency_key": "seed-req-10047-C-1013",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 157000000,
+    "status": "rejected",
+    "updated_at": "2026-02-02T17:00:00+00:00"
+  },
+  {
+    "account_id": "C-1135",
+    "id": "R-10048",
+    "idempotency_key": "seed-req-10048-C-1135",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1022000000,
+    "status": "approved",
+    "updated_at": "2026-03-16T13:00:00+00:00"
+  },
+  {
+    "account_id": "C-1074",
+    "id": "R-10049",
+    "idempotency_key": "seed-req-10049-C-1074",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 291000000,
+    "status": "approved",
+    "updated_at": "2026-03-25T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1125",
+    "id": "R-10050",
+    "idempotency_key": "seed-req-10050-C-1125",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 255000000,
+    "status": "approved",
+    "updated_at": "2026-01-26T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1093",
+    "id": "R-10051",
+    "idempotency_key": "seed-req-10051-C-1093",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1583000000,
+    "status": "submitted",
+    "updated_at": "2026-04-08T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1084",
+    "id": "R-10052",
+    "idempotency_key": "seed-req-10052-C-1084",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1908000000,
+    "status": "submitted",
+    "updated_at": "2026-03-19T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1096",
+    "id": "R-10053",
+    "idempotency_key": "seed-req-10053-C-1096",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4127000000,
+    "status": "submitted",
+    "updated_at": "2026-02-17T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1137",
+    "id": "R-10054",
+    "idempotency_key": "seed-req-10054-C-1137",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4500000000,
+    "status": "rejected",
+    "updated_at": "2026-04-16T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1120",
+    "id": "R-10055",
+    "idempotency_key": "seed-req-10055-C-1120",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 292000000,
+    "status": "approved",
+    "updated_at": "2026-01-10T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1127",
+    "id": "R-10056",
+    "idempotency_key": "seed-req-10056-C-1127",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 359000000,
+    "status": "approved",
+    "updated_at": "2026-01-02T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1176",
+    "id": "R-10057",
+    "idempotency_key": "seed-req-10057-C-1176",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 331000000,
+    "status": "approved",
+    "updated_at": "2026-03-19T17:00:00+00:00"
+  },
+  {
+    "account_id": "C-1212",
+    "id": "R-10058",
+    "idempotency_key": "seed-req-10058-C-1212",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 745000000,
+    "status": "submitted",
+    "updated_at": "2026-02-02T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1216",
+    "id": "R-10059",
+    "idempotency_key": "seed-req-10059-C-1216",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 291000000,
+    "status": "approved",
+    "updated_at": "2026-03-04T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1017",
+    "id": "R-10060",
+    "idempotency_key": "seed-req-10060-C-1017",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1604000000,
+    "status": "approved",
+    "updated_at": "2026-03-19T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1206",
+    "id": "R-10061",
+    "idempotency_key": "seed-req-10061-C-1206",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1773000000,
+    "status": "approved",
+    "updated_at": "2026-03-05T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1011",
+    "id": "R-10062",
+    "idempotency_key": "seed-req-10062-C-1011",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 287000000,
+    "status": "submitted",
+    "updated_at": "2026-01-14T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1208",
+    "id": "R-10063",
+    "idempotency_key": "seed-req-10063-C-1208",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 264000000,
+    "status": "submitted",
+    "updated_at": "2026-01-29T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1088",
+    "id": "R-10064",
+    "idempotency_key": "seed-req-10064-C-1088",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1038000000,
+    "status": "rejected",
+    "updated_at": "2026-03-18T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1086",
+    "id": "R-10065",
+    "idempotency_key": "seed-req-10065-C-1086",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1265000000,
+    "status": "rejected",
+    "updated_at": "2026-03-17T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1148",
+    "id": "R-10066",
+    "idempotency_key": "seed-req-10066-C-1148",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 364000000,
+    "status": "approved",
+    "updated_at": "2026-04-03T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1103",
+    "id": "R-10067",
+    "idempotency_key": "seed-req-10067-C-1103",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 303000000,
+    "status": "submitted",
+    "updated_at": "2026-02-26T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1089",
+    "id": "R-10068",
+    "idempotency_key": "seed-req-10068-C-1089",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1994000000,
+    "status": "approved",
+    "updated_at": "2026-02-02T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1109",
+    "id": "R-10069",
+    "idempotency_key": "seed-req-10069-C-1109",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 274000000,
+    "status": "approved",
+    "updated_at": "2026-01-06T06:00:00+00:00"
+  },
+  {
+    "account_id": "C-1108",
+    "id": "R-10070",
+    "idempotency_key": "seed-req-10070-C-1108",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1836000000,
+    "status": "approved",
+    "updated_at": "2026-01-27T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1219",
+    "id": "R-10071",
+    "idempotency_key": "seed-req-10071-C-1219",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1565000000,
+    "status": "approved",
+    "updated_at": "2026-03-12T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1006",
+    "id": "R-10072",
+    "idempotency_key": "seed-req-10072-C-1006",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1544000000,
+    "status": "submitted",
+    "updated_at": "2026-01-10T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1217",
+    "id": "R-10073",
+    "idempotency_key": "seed-req-10073-C-1217",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 823000000,
+    "status": "submitted",
+    "updated_at": "2026-02-15T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1037",
+    "id": "R-10074",
+    "idempotency_key": "seed-req-10074-C-1037",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1925000000,
+    "status": "approved",
+    "updated_at": "2026-02-13T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1012",
+    "id": "R-10075",
+    "idempotency_key": "seed-req-10075-C-1012",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 342000000,
+    "status": "approved",
+    "updated_at": "2026-04-01T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1010",
+    "id": "R-10076",
+    "idempotency_key": "seed-req-10076-C-1010",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1961000000,
+    "status": "approved",
+    "updated_at": "2026-01-24T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1044",
+    "id": "R-10077",
+    "idempotency_key": "seed-req-10077-C-1044",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1748000000,
+    "status": "submitted",
+    "updated_at": "2026-03-11T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1076",
+    "id": "R-10078",
+    "idempotency_key": "seed-req-10078-C-1076",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1287000000,
+    "status": "rejected",
+    "updated_at": "2026-02-17T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1033",
+    "id": "R-10079",
+    "idempotency_key": "seed-req-10079-C-1033",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 388000000,
+    "status": "approved",
+    "updated_at": "2026-04-02T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1004",
+    "id": "R-10080",
+    "idempotency_key": "seed-req-10080-C-1004",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 179000000,
+    "status": "approved",
+    "updated_at": "2026-04-02T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1082",
+    "id": "R-10081",
+    "idempotency_key": "seed-req-10081-C-1082",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 380000000,
+    "status": "approved",
+    "updated_at": "2026-02-15T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1164",
+    "id": "R-10082",
+    "idempotency_key": "seed-req-10082-C-1164",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 391000000,
+    "status": "approved",
+    "updated_at": "2026-02-04T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1170",
+    "id": "R-10083",
+    "idempotency_key": "seed-req-10083-C-1170",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-02-25T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1039",
+    "id": "R-10084",
+    "idempotency_key": "seed-req-10084-C-1039",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1796000000,
+    "status": "approved",
+    "updated_at": "2026-01-20T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1060",
+    "id": "R-10085",
+    "idempotency_key": "seed-req-10085-C-1060",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 322000000,
+    "status": "approved",
+    "updated_at": "2026-03-15T13:00:00+00:00"
+  },
+  {
+    "account_id": "C-1092",
+    "id": "R-10086",
+    "idempotency_key": "seed-req-10086-C-1092",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1923000000,
+    "status": "submitted",
+    "updated_at": "2026-03-24T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1082",
+    "id": "R-10087",
+    "idempotency_key": "seed-req-10087-C-1082",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 367000000,
+    "status": "rejected",
+    "updated_at": "2026-02-09T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1030",
+    "id": "R-10088",
+    "idempotency_key": "seed-req-10088-C-1030",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 268000000,
+    "status": "approved",
+    "updated_at": "2026-04-16T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1021",
+    "id": "R-10089",
+    "idempotency_key": "seed-req-10089-C-1021",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 227000000,
+    "status": "approved",
+    "updated_at": "2026-03-03T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1076",
+    "id": "R-10090",
+    "idempotency_key": "seed-req-10090-C-1076",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1205000000,
+    "status": "approved",
+    "updated_at": "2026-01-07T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1035",
+    "id": "R-10091",
+    "idempotency_key": "seed-req-10091-C-1035",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 325000000,
+    "status": "submitted",
+    "updated_at": "2026-01-17T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1067",
+    "id": "R-10092",
+    "idempotency_key": "seed-req-10092-C-1067",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1963000000,
+    "status": "approved",
+    "updated_at": "2026-02-21T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1072",
+    "id": "R-10093",
+    "idempotency_key": "seed-req-10093-C-1072",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 351000000,
+    "status": "approved",
+    "updated_at": "2026-03-03T10:00:00+00:00"
+  },
+  {
+    "account_id": "C-1074",
+    "id": "R-10094",
+    "idempotency_key": "seed-req-10094-C-1074",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 264000000,
+    "status": "rejected",
+    "updated_at": "2026-01-21T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1095",
+    "id": "R-10095",
+    "idempotency_key": "seed-req-10095-C-1095",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 346000000,
+    "status": "rejected",
+    "updated_at": "2026-04-14T10:00:00+00:00"
+  },
+  {
+    "account_id": "C-1193",
+    "id": "R-10096",
+    "idempotency_key": "seed-req-10096-C-1193",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 375000000,
+    "status": "submitted",
+    "updated_at": "2026-03-23T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1153",
+    "id": "R-10097",
+    "idempotency_key": "seed-req-10097-C-1153",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 387000000,
+    "status": "approved",
+    "updated_at": "2026-03-31T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1160",
+    "id": "R-10098",
+    "idempotency_key": "seed-req-10098-C-1160",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1822000000,
+    "status": "submitted",
+    "updated_at": "2026-03-05T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1198",
+    "id": "R-10099",
+    "idempotency_key": "seed-req-10099-C-1198",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 4500000000,
+    "status": "rejected",
+    "updated_at": "2026-02-28T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1044",
+    "id": "R-10100",
+    "idempotency_key": "seed-req-10100-C-1044",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1511000000,
+    "status": "submitted",
+    "updated_at": "2026-02-23T10:00:00+00:00"
+  },
+  {
+    "account_id": "C-1199",
+    "id": "R-10101",
+    "idempotency_key": "seed-req-10101-C-1199",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 3775000000,
+    "status": "approved",
+    "updated_at": "2026-03-23T17:00:00+00:00"
+  },
+  {
+    "account_id": "C-1001",
+    "id": "R-10102",
+    "idempotency_key": "seed-req-10102-C-1001",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 258000000,
+    "status": "approved",
+    "updated_at": "2026-01-29T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1081",
+    "id": "R-10103",
+    "idempotency_key": "seed-req-10103-C-1081",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 298000000,
+    "status": "approved",
+    "updated_at": "2026-03-29T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1170",
+    "id": "R-10104",
+    "idempotency_key": "seed-req-10104-C-1170",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-02-18T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1163",
+    "id": "R-10105",
+    "idempotency_key": "seed-req-10105-C-1163",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 250000000,
+    "status": "rejected",
+    "updated_at": "2026-01-12T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1062",
+    "id": "R-10106",
+    "idempotency_key": "seed-req-10106-C-1062",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1634000000,
+    "status": "submitted",
+    "updated_at": "2026-03-12T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1219",
+    "id": "R-10107",
+    "idempotency_key": "seed-req-10107-C-1219",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1312000000,
+    "status": "approved",
+    "updated_at": "2026-01-20T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1190",
+    "id": "R-10108",
+    "idempotency_key": "seed-req-10108-C-1190",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1137000000,
+    "status": "approved",
+    "updated_at": "2026-01-19T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1120",
+    "id": "R-10109",
+    "idempotency_key": "seed-req-10109-C-1120",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 278000000,
+    "status": "submitted",
+    "updated_at": "2026-02-18T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1142",
+    "id": "R-10110",
+    "idempotency_key": "seed-req-10110-C-1142",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1094000000,
+    "status": "rejected",
+    "updated_at": "2026-03-02T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1014",
+    "id": "R-10111",
+    "idempotency_key": "seed-req-10111-C-1014",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-02-23T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1073",
+    "id": "R-10112",
+    "idempotency_key": "seed-req-10112-C-1073",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1820000000,
+    "status": "submitted",
+    "updated_at": "2026-03-03T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1106",
+    "id": "R-10113",
+    "idempotency_key": "seed-req-10113-C-1106",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 395000000,
+    "status": "submitted",
+    "updated_at": "2026-01-02T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1157",
+    "id": "R-10114",
+    "idempotency_key": "seed-req-10114-C-1157",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 367000000,
+    "status": "submitted",
+    "updated_at": "2026-03-26T19:00:00+00:00"
+  },
+  {
+    "account_id": "C-1130",
+    "id": "R-10115",
+    "idempotency_key": "seed-req-10115-C-1130",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1779000000,
+    "status": "submitted",
+    "updated_at": "2026-02-06T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1046",
+    "id": "R-10116",
+    "idempotency_key": "seed-req-10116-C-1046",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4500000000,
+    "status": "rejected",
+    "updated_at": "2026-04-01T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1022",
+    "id": "R-10117",
+    "idempotency_key": "seed-req-10117-C-1022",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 206000000,
+    "status": "rejected",
+    "updated_at": "2026-03-18T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1115",
+    "id": "R-10118",
+    "idempotency_key": "seed-req-10118-C-1115",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 142000000,
+    "status": "submitted",
+    "updated_at": "2026-03-26T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1103",
+    "id": "R-10119",
+    "idempotency_key": "seed-req-10119-C-1103",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 312000000,
+    "status": "submitted",
+    "updated_at": "2026-01-13T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1200",
+    "id": "R-10120",
+    "idempotency_key": "seed-req-10120-C-1200",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 344000000,
+    "status": "approved",
+    "updated_at": "2026-01-26T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1028",
+    "id": "R-10121",
+    "idempotency_key": "seed-req-10121-C-1028",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1120000000,
+    "status": "approved",
+    "updated_at": "2026-02-20T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1210",
+    "id": "R-10122",
+    "idempotency_key": "seed-req-10122-C-1210",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1858000000,
+    "status": "rejected",
+    "updated_at": "2026-04-06T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1096",
+    "id": "R-10123",
+    "idempotency_key": "seed-req-10123-C-1096",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 3688000000,
+    "status": "approved",
+    "updated_at": "2026-03-13T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1081",
+    "id": "R-10124",
+    "idempotency_key": "seed-req-10124-C-1081",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 301000000,
+    "status": "submitted",
+    "updated_at": "2026-03-20T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1183",
+    "id": "R-10125",
+    "idempotency_key": "seed-req-10125-C-1183",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1438000000,
+    "status": "rejected",
+    "updated_at": "2026-03-31T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1066",
+    "id": "R-10126",
+    "idempotency_key": "seed-req-10126-C-1066",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-04-11T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1079",
+    "id": "R-10127",
+    "idempotency_key": "seed-req-10127-C-1079",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1832000000,
+    "status": "submitted",
+    "updated_at": "2026-03-28T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1083",
+    "id": "R-10128",
+    "idempotency_key": "seed-req-10128-C-1083",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1893000000,
+    "status": "rejected",
+    "updated_at": "2026-01-14T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1054",
+    "id": "R-10129",
+    "idempotency_key": "seed-req-10129-C-1054",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 389000000,
+    "status": "rejected",
+    "updated_at": "2026-04-13T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1071",
+    "id": "R-10130",
+    "idempotency_key": "seed-req-10130-C-1071",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-01-28T19:00:00+00:00"
+  },
+  {
+    "account_id": "C-1035",
+    "id": "R-10131",
+    "idempotency_key": "seed-req-10131-C-1035",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 275000000,
+    "status": "approved",
+    "updated_at": "2026-01-04T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1196",
+    "id": "R-10132",
+    "idempotency_key": "seed-req-10132-C-1196",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 865000000,
+    "status": "approved",
+    "updated_at": "2026-02-04T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1189",
+    "id": "R-10133",
+    "idempotency_key": "seed-req-10133-C-1189",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-04-08T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1095",
+    "id": "R-10134",
+    "idempotency_key": "seed-req-10134-C-1095",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 194000000,
+    "status": "approved",
+    "updated_at": "2026-03-31T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1036",
+    "id": "R-10135",
+    "idempotency_key": "seed-req-10135-C-1036",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 364000000,
+    "status": "rejected",
+    "updated_at": "2026-02-01T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1219",
+    "id": "R-10136",
+    "idempotency_key": "seed-req-10136-C-1219",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1297000000,
+    "status": "approved",
+    "updated_at": "2026-04-07T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1076",
+    "id": "R-10137",
+    "idempotency_key": "seed-req-10137-C-1076",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1918000000,
+    "status": "approved",
+    "updated_at": "2026-01-09T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1056",
+    "id": "R-10138",
+    "idempotency_key": "seed-req-10138-C-1056",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 349000000,
+    "status": "submitted",
+    "updated_at": "2026-03-01T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1141",
+    "id": "R-10139",
+    "idempotency_key": "seed-req-10139-C-1141",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1519000000,
+    "status": "approved",
+    "updated_at": "2026-02-15T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1121",
+    "id": "R-10140",
+    "idempotency_key": "seed-req-10140-C-1121",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 356000000,
+    "status": "approved",
+    "updated_at": "2026-03-31T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1041",
+    "id": "R-10141",
+    "idempotency_key": "seed-req-10141-C-1041",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 309000000,
+    "status": "submitted",
+    "updated_at": "2026-03-09T06:00:00+00:00"
+  },
+  {
+    "account_id": "C-1128",
+    "id": "R-10142",
+    "idempotency_key": "seed-req-10142-C-1128",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 389000000,
+    "status": "approved",
+    "updated_at": "2026-01-06T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1215",
+    "id": "R-10143",
+    "idempotency_key": "seed-req-10143-C-1215",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 339000000,
+    "status": "submitted",
+    "updated_at": "2026-02-06T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1165",
+    "id": "R-10144",
+    "idempotency_key": "seed-req-10144-C-1165",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 293000000,
+    "status": "rejected",
+    "updated_at": "2026-02-03T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1003",
+    "id": "R-10145",
+    "idempotency_key": "seed-req-10145-C-1003",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 337000000,
+    "status": "approved",
+    "updated_at": "2026-01-08T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1177",
+    "id": "R-10146",
+    "idempotency_key": "seed-req-10146-C-1177",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 3331000000,
+    "status": "rejected",
+    "updated_at": "2026-01-17T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1001",
+    "id": "R-10147",
+    "idempotency_key": "seed-req-10147-C-1001",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 300000000,
+    "status": "rejected",
+    "updated_at": "2026-02-16T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1182",
+    "id": "R-10148",
+    "idempotency_key": "seed-req-10148-C-1182",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 294000000,
+    "status": "rejected",
+    "updated_at": "2026-04-01T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1017",
+    "id": "R-10149",
+    "idempotency_key": "seed-req-10149-C-1017",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1760000000,
+    "status": "submitted",
+    "updated_at": "2026-01-25T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1081",
+    "id": "R-10150",
+    "idempotency_key": "seed-req-10150-C-1081",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 263000000,
+    "status": "submitted",
+    "updated_at": "2026-03-06T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1208",
+    "id": "R-10151",
+    "idempotency_key": "seed-req-10151-C-1208",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 272000000,
+    "status": "approved",
+    "updated_at": "2026-02-20T10:00:00+00:00"
+  },
+  {
+    "account_id": "C-1139",
+    "id": "R-10152",
+    "idempotency_key": "seed-req-10152-C-1139",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1108000000,
+    "status": "submitted",
+    "updated_at": "2026-01-23T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1053",
+    "id": "R-10153",
+    "idempotency_key": "seed-req-10153-C-1053",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 338000000,
+    "status": "rejected",
+    "updated_at": "2026-03-06T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1170",
+    "id": "R-10154",
+    "idempotency_key": "seed-req-10154-C-1170",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4500000000,
+    "status": "rejected",
+    "updated_at": "2026-02-17T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1112",
+    "id": "R-10155",
+    "idempotency_key": "seed-req-10155-C-1112",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 373000000,
+    "status": "approved",
+    "updated_at": "2026-03-08T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1145",
+    "id": "R-10156",
+    "idempotency_key": "seed-req-10156-C-1145",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 239000000,
+    "status": "submitted",
+    "updated_at": "2026-03-17T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1189",
+    "id": "R-10157",
+    "idempotency_key": "seed-req-10157-C-1189",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-03-31T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1107",
+    "id": "R-10158",
+    "idempotency_key": "seed-req-10158-C-1107",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 392000000,
+    "status": "approved",
+    "updated_at": "2026-01-16T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1088",
+    "id": "R-10159",
+    "idempotency_key": "seed-req-10159-C-1088",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1513000000,
+    "status": "approved",
+    "updated_at": "2026-02-12T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1019",
+    "id": "R-10160",
+    "idempotency_key": "seed-req-10160-C-1019",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 345000000,
+    "status": "rejected",
+    "updated_at": "2026-02-11T17:00:00+00:00"
+  },
+  {
+    "account_id": "C-1155",
+    "id": "R-10161",
+    "idempotency_key": "seed-req-10161-C-1155",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 379000000,
+    "status": "submitted",
+    "updated_at": "2026-02-07T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1109",
+    "id": "R-10162",
+    "idempotency_key": "seed-req-10162-C-1109",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 245000000,
+    "status": "approved",
+    "updated_at": "2026-03-18T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1064",
+    "id": "R-10163",
+    "idempotency_key": "seed-req-10163-C-1064",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1162000000,
+    "status": "submitted",
+    "updated_at": "2026-02-03T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1198",
+    "id": "R-10164",
+    "idempotency_key": "seed-req-10164-C-1198",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-01-21T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1099",
+    "id": "R-10165",
+    "idempotency_key": "seed-req-10165-C-1099",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1901000000,
+    "status": "submitted",
+    "updated_at": "2026-04-14T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1171",
+    "id": "R-10166",
+    "idempotency_key": "seed-req-10166-C-1171",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1881000000,
+    "status": "approved",
+    "updated_at": "2026-03-31T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1094",
+    "id": "R-10167",
+    "idempotency_key": "seed-req-10167-C-1094",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 3495000000,
+    "status": "approved",
+    "updated_at": "2026-02-07T17:00:00+00:00"
+  },
+  {
+    "account_id": "C-1144",
+    "id": "R-10168",
+    "idempotency_key": "seed-req-10168-C-1144",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 280000000,
+    "status": "submitted",
+    "updated_at": "2026-02-14T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1172",
+    "id": "R-10169",
+    "idempotency_key": "seed-req-10169-C-1172",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 256000000,
+    "status": "submitted",
+    "updated_at": "2026-03-17T06:00:00+00:00"
+  },
+  {
+    "account_id": "C-1111",
+    "id": "R-10170",
+    "idempotency_key": "seed-req-10170-C-1111",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 176000000,
+    "status": "submitted",
+    "updated_at": "2026-03-07T10:00:00+00:00"
+  },
+  {
+    "account_id": "C-1141",
+    "id": "R-10171",
+    "idempotency_key": "seed-req-10171-C-1141",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1749000000,
+    "status": "approved",
+    "updated_at": "2026-03-31T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1048",
+    "id": "R-10172",
+    "idempotency_key": "seed-req-10172-C-1048",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-03-15T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1044",
+    "id": "R-10173",
+    "idempotency_key": "seed-req-10173-C-1044",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1921000000,
+    "status": "approved",
+    "updated_at": "2026-03-23T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1019",
+    "id": "R-10174",
+    "idempotency_key": "seed-req-10174-C-1019",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 359000000,
+    "status": "submitted",
+    "updated_at": "2026-02-17T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1186",
+    "id": "R-10175",
+    "idempotency_key": "seed-req-10175-C-1186",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1232000000,
+    "status": "rejected",
+    "updated_at": "2026-04-09T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1039",
+    "id": "R-10176",
+    "idempotency_key": "seed-req-10176-C-1039",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1259000000,
+    "status": "submitted",
+    "updated_at": "2026-02-23T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1029",
+    "id": "R-10177",
+    "idempotency_key": "seed-req-10177-C-1029",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 393000000,
+    "status": "rejected",
+    "updated_at": "2026-03-07T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1039",
+    "id": "R-10178",
+    "idempotency_key": "seed-req-10178-C-1039",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1671000000,
+    "status": "submitted",
+    "updated_at": "2026-03-06T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1055",
+    "id": "R-10179",
+    "idempotency_key": "seed-req-10179-C-1055",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 213000000,
+    "status": "submitted",
+    "updated_at": "2026-01-15T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1063",
+    "id": "R-10180",
+    "idempotency_key": "seed-req-10180-C-1063",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-04-09T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1150",
+    "id": "R-10181",
+    "idempotency_key": "seed-req-10181-C-1150",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 278000000,
+    "status": "submitted",
+    "updated_at": "2026-03-26T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1204",
+    "id": "R-10182",
+    "idempotency_key": "seed-req-10182-C-1204",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 3697000000,
+    "status": "rejected",
+    "updated_at": "2026-04-08T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1183",
+    "id": "R-10183",
+    "idempotency_key": "seed-req-10183-C-1183",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1412000000,
+    "status": "submitted",
+    "updated_at": "2026-02-01T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1156",
+    "id": "R-10184",
+    "idempotency_key": "seed-req-10184-C-1156",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 315000000,
+    "status": "submitted",
+    "updated_at": "2026-01-16T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1161",
+    "id": "R-10185",
+    "idempotency_key": "seed-req-10185-C-1161",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 379000000,
+    "status": "submitted",
+    "updated_at": "2026-02-21T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1097",
+    "id": "R-10186",
+    "idempotency_key": "seed-req-10186-C-1097",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 194000000,
+    "status": "rejected",
+    "updated_at": "2026-03-24T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1071",
+    "id": "R-10187",
+    "idempotency_key": "seed-req-10187-C-1071",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-01-27T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1073",
+    "id": "R-10188",
+    "idempotency_key": "seed-req-10188-C-1073",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1922000000,
+    "status": "submitted",
+    "updated_at": "2026-02-01T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1001",
+    "id": "R-10189",
+    "idempotency_key": "seed-req-10189-C-1001",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 342000000,
+    "status": "submitted",
+    "updated_at": "2026-01-17T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1203",
+    "id": "R-10190",
+    "idempotency_key": "seed-req-10190-C-1203",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 361000000,
+    "status": "submitted",
+    "updated_at": "2026-04-05T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1209",
+    "id": "R-10191",
+    "idempotency_key": "seed-req-10191-C-1209",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1461000000,
+    "status": "approved",
+    "updated_at": "2026-02-04T06:00:00+00:00"
+  },
+  {
+    "account_id": "C-1129",
+    "id": "R-10192",
+    "idempotency_key": "seed-req-10192-C-1129",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1809000000,
+    "status": "rejected",
+    "updated_at": "2026-02-18T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1038",
+    "id": "R-10193",
+    "idempotency_key": "seed-req-10193-C-1038",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1069000000,
+    "status": "approved",
+    "updated_at": "2026-03-31T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1088",
+    "id": "R-10194",
+    "idempotency_key": "seed-req-10194-C-1088",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1263000000,
+    "status": "approved",
+    "updated_at": "2026-02-04T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1011",
+    "id": "R-10195",
+    "idempotency_key": "seed-req-10195-C-1011",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 311000000,
+    "status": "approved",
+    "updated_at": "2026-02-11T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1110",
+    "id": "R-10196",
+    "idempotency_key": "seed-req-10196-C-1110",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1735000000,
+    "status": "submitted",
+    "updated_at": "2026-03-13T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1052",
+    "id": "R-10197",
+    "idempotency_key": "seed-req-10197-C-1052",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 245000000,
+    "status": "approved",
+    "updated_at": "2026-04-14T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1211",
+    "id": "R-10198",
+    "idempotency_key": "seed-req-10198-C-1211",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 310000000,
+    "status": "approved",
+    "updated_at": "2026-04-11T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1152",
+    "id": "R-10199",
+    "idempotency_key": "seed-req-10199-C-1152",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 957000000,
+    "status": "submitted",
+    "updated_at": "2026-03-12T19:00:00+00:00"
+  },
+  {
+    "account_id": "C-1106",
+    "id": "R-10200",
+    "idempotency_key": "seed-req-10200-C-1106",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 286000000,
+    "status": "rejected",
+    "updated_at": "2026-04-03T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1076",
+    "id": "R-10201",
+    "idempotency_key": "seed-req-10201-C-1076",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1965000000,
+    "status": "submitted",
+    "updated_at": "2026-03-22T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1078",
+    "id": "R-10202",
+    "idempotency_key": "seed-req-10202-C-1078",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 395000000,
+    "status": "approved",
+    "updated_at": "2026-03-11T13:00:00+00:00"
+  },
+  {
+    "account_id": "C-1014",
+    "id": "R-10203",
+    "idempotency_key": "seed-req-10203-C-1014",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-03-21T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1005",
+    "id": "R-10204",
+    "idempotency_key": "seed-req-10204-C-1005",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 277000000,
+    "status": "approved",
+    "updated_at": "2026-02-03T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1124",
+    "id": "R-10205",
+    "idempotency_key": "seed-req-10205-C-1124",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 379000000,
+    "status": "approved",
+    "updated_at": "2026-04-03T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1151",
+    "id": "R-10206",
+    "idempotency_key": "seed-req-10206-C-1151",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1086000000,
+    "status": "approved",
+    "updated_at": "2026-02-01T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1042",
+    "id": "R-10207",
+    "idempotency_key": "seed-req-10207-C-1042",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 4333000000,
+    "status": "submitted",
+    "updated_at": "2026-04-02T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1185",
+    "id": "R-10208",
+    "idempotency_key": "seed-req-10208-C-1185",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 267000000,
+    "status": "submitted",
+    "updated_at": "2026-01-06T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1181",
+    "id": "R-10209",
+    "idempotency_key": "seed-req-10209-C-1181",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 224000000,
+    "status": "submitted",
+    "updated_at": "2026-01-05T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1131",
+    "id": "R-10210",
+    "idempotency_key": "seed-req-10210-C-1131",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-01-03T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1172",
+    "id": "R-10211",
+    "idempotency_key": "seed-req-10211-C-1172",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 352000000,
+    "status": "approved",
+    "updated_at": "2026-02-20T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1212",
+    "id": "R-10212",
+    "idempotency_key": "seed-req-10212-C-1212",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1499000000,
+    "status": "approved",
+    "updated_at": "2026-03-21T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1188",
+    "id": "R-10213",
+    "idempotency_key": "seed-req-10213-C-1188",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1873000000,
+    "status": "rejected",
+    "updated_at": "2026-01-29T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1156",
+    "id": "R-10214",
+    "idempotency_key": "seed-req-10214-C-1156",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 378000000,
+    "status": "submitted",
+    "updated_at": "2026-04-03T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1026",
+    "id": "R-10215",
+    "idempotency_key": "seed-req-10215-C-1026",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 723000000,
+    "status": "approved",
+    "updated_at": "2026-02-28T13:00:00+00:00"
+  },
+  {
+    "account_id": "C-1147",
+    "id": "R-10216",
+    "idempotency_key": "seed-req-10216-C-1147",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1670000000,
+    "status": "rejected",
+    "updated_at": "2026-02-23T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1169",
+    "id": "R-10217",
+    "idempotency_key": "seed-req-10217-C-1169",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 171000000,
+    "status": "approved",
+    "updated_at": "2026-03-13T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1215",
+    "id": "R-10218",
+    "idempotency_key": "seed-req-10218-C-1215",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 321000000,
+    "status": "approved",
+    "updated_at": "2026-02-12T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1003",
+    "id": "R-10219",
+    "idempotency_key": "seed-req-10219-C-1003",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 351000000,
+    "status": "submitted",
+    "updated_at": "2026-02-10T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1190",
+    "id": "R-10220",
+    "idempotency_key": "seed-req-10220-C-1190",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1024000000,
+    "status": "approved",
+    "updated_at": "2026-03-11T06:00:00+00:00"
+  },
+  {
+    "account_id": "C-1089",
+    "id": "R-10221",
+    "idempotency_key": "seed-req-10221-C-1089",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1985000000,
+    "status": "submitted",
+    "updated_at": "2026-01-16T19:00:00+00:00"
+  },
+  {
+    "account_id": "C-1022",
+    "id": "R-10222",
+    "idempotency_key": "seed-req-10222-C-1022",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 380000000,
+    "status": "submitted",
+    "updated_at": "2026-03-19T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1175",
+    "id": "R-10223",
+    "idempotency_key": "seed-req-10223-C-1175",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1488000000,
+    "status": "rejected",
+    "updated_at": "2026-02-18T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1053",
+    "id": "R-10224",
+    "idempotency_key": "seed-req-10224-C-1053",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 263000000,
+    "status": "approved",
+    "updated_at": "2026-02-23T09:00:00+00:00"
+  },
+  {
+    "account_id": "C-1113",
+    "id": "R-10225",
+    "idempotency_key": "seed-req-10225-C-1113",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1762000000,
+    "status": "approved",
+    "updated_at": "2026-02-16T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1115",
+    "id": "R-10226",
+    "idempotency_key": "seed-req-10226-C-1115",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 321000000,
+    "status": "approved",
+    "updated_at": "2026-03-05T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1059",
+    "id": "R-10227",
+    "idempotency_key": "seed-req-10227-C-1059",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1812000000,
+    "status": "approved",
+    "updated_at": "2026-02-04T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1022",
+    "id": "R-10228",
+    "idempotency_key": "seed-req-10228-C-1022",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 392000000,
+    "status": "rejected",
+    "updated_at": "2026-01-02T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1097",
+    "id": "R-10229",
+    "idempotency_key": "seed-req-10229-C-1097",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 340000000,
+    "status": "approved",
+    "updated_at": "2026-03-13T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1093",
+    "id": "R-10230",
+    "idempotency_key": "seed-req-10230-C-1093",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1608000000,
+    "status": "submitted",
+    "updated_at": "2026-02-12T17:00:00+00:00"
+  },
+  {
+    "account_id": "C-1099",
+    "id": "R-10231",
+    "idempotency_key": "seed-req-10231-C-1099",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1825000000,
+    "status": "approved",
+    "updated_at": "2026-04-06T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1191",
+    "id": "R-10232",
+    "idempotency_key": "seed-req-10232-C-1191",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1256000000,
+    "status": "submitted",
+    "updated_at": "2026-01-19T10:00:00+00:00"
+  },
+  {
+    "account_id": "C-1063",
+    "id": "R-10233",
+    "idempotency_key": "seed-req-10233-C-1063",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-01-06T13:00:00+00:00"
+  },
+  {
+    "account_id": "C-1213",
+    "id": "R-10234",
+    "idempotency_key": "seed-req-10234-C-1213",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1414000000,
+    "status": "rejected",
+    "updated_at": "2026-02-18T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1022",
+    "id": "R-10235",
+    "idempotency_key": "seed-req-10235-C-1022",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 199000000,
+    "status": "rejected",
+    "updated_at": "2026-02-06T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1199",
+    "id": "R-10236",
+    "idempotency_key": "seed-req-10236-C-1199",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 4112000000,
+    "status": "submitted",
+    "updated_at": "2026-02-23T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1097",
+    "id": "R-10237",
+    "idempotency_key": "seed-req-10237-C-1097",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 295000000,
+    "status": "rejected",
+    "updated_at": "2026-02-09T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1205",
+    "id": "R-10238",
+    "idempotency_key": "seed-req-10238-C-1205",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 532000000,
+    "status": "approved",
+    "updated_at": "2026-04-16T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1180",
+    "id": "R-10239",
+    "idempotency_key": "seed-req-10239-C-1180",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 273000000,
+    "status": "approved",
+    "updated_at": "2026-03-08T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1050",
+    "id": "R-10240",
+    "idempotency_key": "seed-req-10240-C-1050",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1461000000,
+    "status": "submitted",
+    "updated_at": "2026-04-07T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1120",
+    "id": "R-10241",
+    "idempotency_key": "seed-req-10241-C-1120",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 208000000,
+    "status": "submitted",
+    "updated_at": "2026-04-14T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1109",
+    "id": "R-10242",
+    "idempotency_key": "seed-req-10242-C-1109",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 350000000,
+    "status": "submitted",
+    "updated_at": "2026-01-02T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1169",
+    "id": "R-10243",
+    "idempotency_key": "seed-req-10243-C-1169",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 331000000,
+    "status": "rejected",
+    "updated_at": "2026-03-20T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1018",
+    "id": "R-10244",
+    "idempotency_key": "seed-req-10244-C-1018",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 343000000,
+    "status": "rejected",
+    "updated_at": "2026-01-05T19:00:00+00:00"
+  },
+  {
+    "account_id": "C-1155",
+    "id": "R-10245",
+    "idempotency_key": "seed-req-10245-C-1155",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 399000000,
+    "status": "approved",
+    "updated_at": "2026-01-18T17:00:00+00:00"
+  },
+  {
+    "account_id": "C-1197",
+    "id": "R-10246",
+    "idempotency_key": "seed-req-10246-C-1197",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 291000000,
+    "status": "submitted",
+    "updated_at": "2026-01-06T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1028",
+    "id": "R-10247",
+    "idempotency_key": "seed-req-10247-C-1028",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1137000000,
+    "status": "rejected",
+    "updated_at": "2026-01-25T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1026",
+    "id": "R-10248",
+    "idempotency_key": "seed-req-10248-C-1026",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1884000000,
+    "status": "approved",
+    "updated_at": "2026-01-10T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1172",
+    "id": "R-10249",
+    "idempotency_key": "seed-req-10249-C-1172",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 329000000,
+    "status": "approved",
+    "updated_at": "2026-02-04T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1186",
+    "id": "R-10250",
+    "idempotency_key": "seed-req-10250-C-1186",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1990000000,
+    "status": "submitted",
+    "updated_at": "2026-01-02T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1023",
+    "id": "R-10251",
+    "idempotency_key": "seed-req-10251-C-1023",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-02-06T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1004",
+    "id": "R-10252",
+    "idempotency_key": "seed-req-10252-C-1004",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 227000000,
+    "status": "submitted",
+    "updated_at": "2026-01-02T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1038",
+    "id": "R-10253",
+    "idempotency_key": "seed-req-10253-C-1038",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1887000000,
+    "status": "approved",
+    "updated_at": "2026-04-04T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1192",
+    "id": "R-10254",
+    "idempotency_key": "seed-req-10254-C-1192",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 115000000,
+    "status": "approved",
+    "updated_at": "2026-01-09T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1091",
+    "id": "R-10255",
+    "idempotency_key": "seed-req-10255-C-1091",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1665000000,
+    "status": "approved",
+    "updated_at": "2026-01-23T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1076",
+    "id": "R-10256",
+    "idempotency_key": "seed-req-10256-C-1076",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1211000000,
+    "status": "approved",
+    "updated_at": "2026-03-17T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1111",
+    "id": "R-10257",
+    "idempotency_key": "seed-req-10257-C-1111",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 342000000,
+    "status": "rejected",
+    "updated_at": "2026-03-09T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1007",
+    "id": "R-10258",
+    "idempotency_key": "seed-req-10258-C-1007",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1798000000,
+    "status": "approved",
+    "updated_at": "2026-03-02T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1212",
+    "id": "R-10259",
+    "idempotency_key": "seed-req-10259-C-1212",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1767000000,
+    "status": "approved",
+    "updated_at": "2026-03-07T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1017",
+    "id": "R-10260",
+    "idempotency_key": "seed-req-10260-C-1017",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1964000000,
+    "status": "approved",
+    "updated_at": "2026-03-05T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1166",
+    "id": "R-10261",
+    "idempotency_key": "seed-req-10261-C-1166",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1831000000,
+    "status": "rejected",
+    "updated_at": "2026-02-24T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1197",
+    "id": "R-10262",
+    "idempotency_key": "seed-req-10262-C-1197",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 266000000,
+    "status": "rejected",
+    "updated_at": "2026-03-04T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1117",
+    "id": "R-10263",
+    "idempotency_key": "seed-req-10263-C-1117",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1981000000,
+    "status": "approved",
+    "updated_at": "2026-03-07T13:00:00+00:00"
+  },
+  {
+    "account_id": "C-1029",
+    "id": "R-10264",
+    "idempotency_key": "seed-req-10264-C-1029",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 369000000,
+    "status": "approved",
+    "updated_at": "2026-01-29T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1075",
+    "id": "R-10265",
+    "idempotency_key": "seed-req-10265-C-1075",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1761000000,
+    "status": "approved",
+    "updated_at": "2026-02-27T10:00:00+00:00"
+  },
+  {
+    "account_id": "C-1205",
+    "id": "R-10266",
+    "idempotency_key": "seed-req-10266-C-1205",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 568000000,
+    "status": "submitted",
+    "updated_at": "2026-04-02T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1034",
+    "id": "R-10267",
+    "idempotency_key": "seed-req-10267-C-1034",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 390000000,
+    "status": "rejected",
+    "updated_at": "2026-03-01T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1051",
+    "id": "R-10268",
+    "idempotency_key": "seed-req-10268-C-1051",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 4500000000,
+    "status": "approved",
+    "updated_at": "2026-01-04T17:00:00+00:00"
+  },
+  {
+    "account_id": "C-1211",
+    "id": "R-10269",
+    "idempotency_key": "seed-req-10269-C-1211",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 308000000,
+    "status": "submitted",
+    "updated_at": "2026-03-21T06:00:00+00:00"
+  },
+  {
+    "account_id": "C-1200",
+    "id": "R-10270",
+    "idempotency_key": "seed-req-10270-C-1200",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 400000000,
+    "status": "rejected",
+    "updated_at": "2026-02-03T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1205",
+    "id": "R-10271",
+    "idempotency_key": "seed-req-10271-C-1205",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1484000000,
+    "status": "submitted",
+    "updated_at": "2026-01-02T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1208",
+    "id": "R-10272",
+    "idempotency_key": "seed-req-10272-C-1208",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 357000000,
+    "status": "approved",
+    "updated_at": "2026-04-10T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1034",
+    "id": "R-10273",
+    "idempotency_key": "seed-req-10273-C-1034",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 348000000,
+    "status": "rejected",
+    "updated_at": "2026-01-02T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1030",
+    "id": "R-10274",
+    "idempotency_key": "seed-req-10274-C-1030",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 390000000,
+    "status": "approved",
+    "updated_at": "2026-02-15T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1126",
+    "id": "R-10275",
+    "idempotency_key": "seed-req-10275-C-1126",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1616000000,
+    "status": "submitted",
+    "updated_at": "2026-01-12T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1120",
+    "id": "R-10276",
+    "idempotency_key": "seed-req-10276-C-1120",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 306000000,
+    "status": "approved",
+    "updated_at": "2026-04-02T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1077",
+    "id": "R-10277",
+    "idempotency_key": "seed-req-10277-C-1077",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 319000000,
+    "status": "submitted",
+    "updated_at": "2026-03-24T06:00:00+00:00"
+  },
+  {
+    "account_id": "C-1185",
+    "id": "R-10278",
+    "idempotency_key": "seed-req-10278-C-1185",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 355000000,
+    "status": "approved",
+    "updated_at": "2026-01-04T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1009",
+    "id": "R-10279",
+    "idempotency_key": "seed-req-10279-C-1009",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 252000000,
+    "status": "submitted",
+    "updated_at": "2026-04-14T06:00:00+00:00"
+  },
+  {
+    "account_id": "C-1063",
+    "id": "R-10280",
+    "idempotency_key": "seed-req-10280-C-1063",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-02-08T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1194",
+    "id": "R-10281",
+    "idempotency_key": "seed-req-10281-C-1194",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 279000000,
+    "status": "approved",
+    "updated_at": "2026-03-30T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1050",
+    "id": "R-10282",
+    "idempotency_key": "seed-req-10282-C-1050",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1437000000,
+    "status": "submitted",
+    "updated_at": "2026-01-06T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1067",
+    "id": "R-10283",
+    "idempotency_key": "seed-req-10283-C-1067",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1988000000,
+    "status": "approved",
+    "updated_at": "2026-01-10T19:00:00+00:00"
+  },
+  {
+    "account_id": "C-1113",
+    "id": "R-10284",
+    "idempotency_key": "seed-req-10284-C-1113",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1829000000,
+    "status": "rejected",
+    "updated_at": "2026-03-26T20:00:00+00:00"
+  },
+  {
+    "account_id": "C-1135",
+    "id": "R-10285",
+    "idempotency_key": "seed-req-10285-C-1135",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1879000000,
+    "status": "approved",
+    "updated_at": "2026-03-05T16:00:00+00:00"
+  },
+  {
+    "account_id": "C-1206",
+    "id": "R-10286",
+    "idempotency_key": "seed-req-10286-C-1206",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1924000000,
+    "status": "submitted",
+    "updated_at": "2026-02-23T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1045",
+    "id": "R-10287",
+    "idempotency_key": "seed-req-10287-C-1045",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1254000000,
+    "status": "rejected",
+    "updated_at": "2026-04-10T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1013",
+    "id": "R-10288",
+    "idempotency_key": "seed-req-10288-C-1013",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 286000000,
+    "status": "submitted",
+    "updated_at": "2026-02-19T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1049",
+    "id": "R-10289",
+    "idempotency_key": "seed-req-10289-C-1049",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 825000000,
+    "status": "approved",
+    "updated_at": "2026-01-31T21:00:00+00:00"
+  },
+  {
+    "account_id": "C-1180",
+    "id": "R-10290",
+    "idempotency_key": "seed-req-10290-C-1180",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 238000000,
+    "status": "approved",
+    "updated_at": "2026-03-24T23:00:00+00:00"
+  },
+  {
+    "account_id": "C-1070",
+    "id": "R-10291",
+    "idempotency_key": "seed-req-10291-C-1070",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1219000000,
+    "status": "approved",
+    "updated_at": "2026-02-28T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1217",
+    "id": "R-10292",
+    "idempotency_key": "seed-req-10292-C-1217",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 984000000,
+    "status": "approved",
+    "updated_at": "2026-03-24T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1191",
+    "id": "R-10293",
+    "idempotency_key": "seed-req-10293-C-1191",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1804000000,
+    "status": "submitted",
+    "updated_at": "2026-02-25T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1154",
+    "id": "R-10294",
+    "idempotency_key": "seed-req-10294-C-1154",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 288000000,
+    "status": "submitted",
+    "updated_at": "2026-03-12T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1008",
+    "id": "R-10295",
+    "idempotency_key": "seed-req-10295-C-1008",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 77000000,
+    "status": "approved",
+    "updated_at": "2026-01-26T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1170",
+    "id": "R-10296",
+    "idempotency_key": "seed-req-10296-C-1170",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 4500000000,
+    "status": "rejected",
+    "updated_at": "2026-01-10T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1150",
+    "id": "R-10297",
+    "idempotency_key": "seed-req-10297-C-1150",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 295000000,
+    "status": "submitted",
+    "updated_at": "2026-01-10T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1073",
+    "id": "R-10298",
+    "idempotency_key": "seed-req-10298-C-1073",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1807000000,
+    "status": "submitted",
+    "updated_at": "2026-03-02T11:00:00+00:00"
+  },
+  {
+    "account_id": "C-1101",
+    "id": "R-10299",
+    "idempotency_key": "seed-req-10299-C-1101",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 351000000,
+    "status": "rejected",
+    "updated_at": "2026-02-18T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1118",
+    "id": "R-10300",
+    "idempotency_key": "seed-req-10300-C-1118",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1905000000,
+    "status": "approved",
+    "updated_at": "2026-02-09T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1164",
+    "id": "R-10301",
+    "idempotency_key": "seed-req-10301-C-1164",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 292000000,
+    "status": "approved",
+    "updated_at": "2026-04-05T22:00:00+00:00"
+  },
+  {
+    "account_id": "C-1171",
+    "id": "R-10302",
+    "idempotency_key": "seed-req-10302-C-1171",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 1261000000,
+    "status": "submitted",
+    "updated_at": "2026-03-23T12:00:00+00:00"
+  },
+  {
+    "account_id": "C-1130",
+    "id": "R-10303",
+    "idempotency_key": "seed-req-10303-C-1130",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1226000000,
+    "status": "approved",
+    "updated_at": "2026-01-08T15:00:00+00:00"
+  },
+  {
+    "account_id": "C-1051",
+    "id": "R-10304",
+    "idempotency_key": "seed-req-10304-C-1051",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 4500000000,
+    "status": "rejected",
+    "updated_at": "2026-02-18T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1078",
+    "id": "R-10305",
+    "idempotency_key": "seed-req-10305-C-1078",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 358000000,
+    "status": "submitted",
+    "updated_at": "2026-01-11T01:00:00+00:00"
+  },
+  {
+    "account_id": "C-1040",
+    "id": "R-10306",
+    "idempotency_key": "seed-req-10306-C-1040",
+    "reason": "Ký hợp đồng cung cấp giấy in và mực in dài hạn cho chi nhánh mới",
+    "requested_vnd": 1730000000,
+    "status": "submitted",
+    "updated_at": "2026-01-15T07:00:00+00:00"
+  },
+  {
+    "account_id": "C-1153",
+    "id": "R-10307",
+    "idempotency_key": "seed-req-10307-C-1153",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 395000000,
+    "status": "approved",
+    "updated_at": "2026-02-10T19:00:00+00:00"
+  },
+  {
+    "account_id": "C-1083",
+    "id": "R-10308",
+    "idempotency_key": "seed-req-10308-C-1083",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 1973000000,
+    "status": "approved",
+    "updated_at": "2026-01-20T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1202",
+    "id": "R-10309",
+    "idempotency_key": "seed-req-10309-C-1202",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 394000000,
+    "status": "approved",
+    "updated_at": "2026-02-10T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1083",
+    "id": "R-10310",
+    "idempotency_key": "seed-req-10310-C-1083",
+    "reason": "Mở rộng quy mô mua sắm máy in đa năng quý tới",
+    "requested_vnd": 1976000000,
+    "status": "approved",
+    "updated_at": "2026-04-09T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1186",
+    "id": "R-10311",
+    "idempotency_key": "seed-req-10311-C-1186",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1786000000,
+    "status": "rejected",
+    "updated_at": "2026-04-14T18:00:00+00:00"
+  },
+  {
+    "account_id": "C-1091",
+    "id": "R-10312",
+    "idempotency_key": "seed-req-10312-C-1091",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1790000000,
+    "status": "approved",
+    "updated_at": "2026-02-09T03:00:00+00:00"
+  },
+  {
+    "account_id": "C-1034",
+    "id": "R-10313",
+    "idempotency_key": "seed-req-10313-C-1034",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 378000000,
+    "status": "submitted",
+    "updated_at": "2026-01-10T04:00:00+00:00"
+  },
+  {
+    "account_id": "C-1103",
+    "id": "R-10314",
+    "idempotency_key": "seed-req-10314-C-1103",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 339000000,
+    "status": "approved",
+    "updated_at": "2026-03-16T00:00:00+00:00"
+  },
+  {
+    "account_id": "C-1016",
+    "id": "R-10315",
+    "idempotency_key": "seed-req-10315-C-1016",
+    "reason": "Đơn hàng định kỳ tăng 25% so với quý trước",
+    "requested_vnd": 390000000,
+    "status": "submitted",
+    "updated_at": "2026-03-18T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1084",
+    "id": "R-10316",
+    "idempotency_key": "seed-req-10316-C-1084",
+    "reason": "Bổ sung hạn mức cho đợt mua sắm cuối năm",
+    "requested_vnd": 1804000000,
+    "status": "approved",
+    "updated_at": "2026-04-18T14:00:00+00:00"
+  },
+  {
+    "account_id": "C-1061",
+    "id": "R-10317",
+    "idempotency_key": "seed-req-10317-C-1061",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 4500000000,
+    "status": "submitted",
+    "updated_at": "2026-04-05T08:00:00+00:00"
+  },
+  {
+    "account_id": "C-1090",
+    "id": "R-10318",
+    "idempotency_key": "seed-req-10318-C-1090",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 203000000,
+    "status": "submitted",
+    "updated_at": "2026-04-16T02:00:00+00:00"
+  },
+  {
+    "account_id": "C-1033",
+    "id": "R-10319",
+    "idempotency_key": "seed-req-10319-C-1033",
+    "reason": "Tăng nhu cầu thiết bị trình chiếu và hội nghị trực tuyến",
+    "requested_vnd": 384000000,
+    "status": "approved",
+    "updated_at": "2026-01-25T05:00:00+00:00"
+  },
+  {
+    "account_id": "C-1179",
+    "id": "R-10320",
+    "idempotency_key": "seed-req-10320-C-1179",
+    "reason": "Nâng cấp hệ thống máy photocopy cho khối văn phòng",
+    "requested_vnd": 1834000000,
+    "status": "submitted",
+    "updated_at": "2026-02-12T20:00:00+00:00"
+  }
+]

@@ -1,0 +1,1982 @@
+[
+  {
+    "credit_vnd": 245000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Thiên Long Group",
+    "id": "C-1001",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-31T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 226000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Thành Đạt Miền Trung",
+    "id": "C-1002",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-01T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 309000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Khải Hoàn Pro",
+    "id": "C-1003",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-17T23:00:00+00:00"
+  },
+  {
+    "credit_vnd": 92000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Hưng Thịnh Miền Trung",
+    "id": "C-1004",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-26T02:00:00+00:00"
+  },
+  {
+    "credit_vnd": 252000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Nhật Minh Miền Nam",
+    "id": "C-1005",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-06T02:00:00+00:00"
+  },
+  {
+    "credit_vnd": 806000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Cửu Long Group",
+    "id": "C-1006",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-24T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1701000000,
+    "display_name": "Công ty CP Giải pháp In ấn Đông Á Miền Nam",
+    "id": "C-1007",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-16T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 50000000,
+    "display_name": "Công ty CP Giải pháp In ấn Hoàng Gia Việt Nam",
+    "id": "C-1008",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-16T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 240000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Sông Hồng Việt Nam",
+    "id": "C-1009",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-28T06:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1743000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Mekong Miền Bắc",
+    "id": "C-1010",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-27T23:00:00+00:00"
+  },
+  {
+    "credit_vnd": 233000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Mekong Plus",
+    "id": "C-1011",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-03-28T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 209000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Trường Sơn Việt Nam",
+    "id": "C-1012",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-10T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 125000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Ngọc Lan Miền Nam",
+    "id": "C-1013",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "pending",
+    "updated_at": "2026-03-28T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 8477000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Vĩnh Phát Miền Trung",
+    "id": "C-1014",
+    "region": "Bình Dương",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-03-04T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 342000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Ánh Dương Tech",
+    "id": "C-1015",
+    "region": "Đồng Nai",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-02T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 284000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Đại Nam Miền Trung",
+    "id": "C-1016",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "pending",
+    "updated_at": "2026-03-28T03:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1567000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Hồng Hà Miền Bắc",
+    "id": "C-1017",
+    "region": "Hà Nội",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-04T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 291000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Tràng An Miền Nam",
+    "id": "C-1018",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-04T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 162000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Tân Tiến Tech",
+    "id": "C-1019",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-01T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1307000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Cửu Long Tech",
+    "id": "C-1020",
+    "region": "Hải Phòng",
+    "segment": "mid",
+    "status": "pending",
+    "updated_at": "2026-03-04T05:00:00+00:00"
+  },
+  {
+    "credit_vnd": 70000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Thành Đạt Pro",
+    "id": "C-1021",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-11T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 177000000,
+    "display_name": "Công ty CP Giải pháp In ấn Ánh Dương Pro",
+    "id": "C-1022",
+    "region": "Bình Dương",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-04T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 6248000000,
+    "display_name": "Công ty CP Giải pháp In ấn Hồng Hà Miền Bắc",
+    "id": "C-1023",
+    "region": "Đồng Nai",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-11T02:00:00+00:00"
+  },
+  {
+    "credit_vnd": 137000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Trường Sơn Miền Bắc",
+    "id": "C-1024",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-02T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 233000000,
+    "display_name": "Công ty CP Giải pháp In ấn Thiên Long Miền Nam",
+    "id": "C-1025",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-20T09:00:00+00:00"
+  },
+  {
+    "credit_vnd": 510000000,
+    "display_name": "Công ty CP Giải pháp In ấn Thiên Long Tech",
+    "id": "C-1026",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-04-07T15:00:00+00:00"
+  },
+  {
+    "credit_vnd": 341000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Hải Đăng Group",
+    "id": "C-1027",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-13T05:00:00+00:00"
+  },
+  {
+    "credit_vnd": 674000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Hồng Hà Pro",
+    "id": "C-1028",
+    "region": "Hải Phòng",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-02-06T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 183000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Hòa Bình Miền Trung",
+    "id": "C-1029",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-22T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 65000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Phú Quý Pro",
+    "id": "C-1030",
+    "region": "Bình Dương",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-03T19:00:00+00:00"
+  },
+  {
+    "credit_vnd": 5451000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Lạc Việt Group",
+    "id": "C-1031",
+    "region": "Đồng Nai",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-02-14T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 292000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Mekong Miền Bắc",
+    "id": "C-1032",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-18T23:00:00+00:00"
+  },
+  {
+    "credit_vnd": 367000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Thịnh Vượng Miền Trung",
+    "id": "C-1033",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-31T06:00:00+00:00"
+  },
+  {
+    "credit_vnd": 316000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Tràng An Việt Nam",
+    "id": "C-1034",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-02T15:00:00+00:00"
+  },
+  {
+    "credit_vnd": 117000000,
+    "display_name": "Công ty CP Giải pháp In ấn Sao Mai Plus",
+    "id": "C-1035",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-09T22:00:00+00:00"
+  },
+  {
+    "credit_vnd": 293000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Hưng Thịnh Việt Nam",
+    "id": "C-1036",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-09T04:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1605000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Việt Hưng Việt Nam",
+    "id": "C-1037",
+    "region": "Cần Thơ",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-12T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 834000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Nhật Minh Tech",
+    "id": "C-1038",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-04T13:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1158000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Kim Cương Tech",
+    "id": "C-1039",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-10T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1325000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Sài Gòn Miền Bắc",
+    "id": "C-1040",
+    "region": "Bắc Ninh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-03T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 168000000,
+    "display_name": "Công ty CP Giải pháp In ấn Sài Gòn Miền Trung",
+    "id": "C-1041",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "pending",
+    "updated_at": "2026-03-05T22:00:00+00:00"
+  },
+  {
+    "credit_vnd": 4317000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Bảo Minh Group",
+    "id": "C-1042",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-11T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 113000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Tâm Đức Miền Bắc",
+    "id": "C-1043",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-26T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 962000000,
+    "display_name": "Công ty CP Giải pháp In ấn Hưng Thịnh Miền Nam",
+    "id": "C-1044",
+    "region": "Hải Phòng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-26T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 838000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Bảo Minh Pro",
+    "id": "C-1045",
+    "region": "Cần Thơ",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-04-03T17:00:00+00:00"
+  },
+  {
+    "credit_vnd": 7155000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Đông Á Plus",
+    "id": "C-1046",
+    "region": "Bình Dương",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-25T21:00:00+00:00"
+  },
+  {
+    "credit_vnd": 6602000000,
+    "display_name": "Công ty CP Giải pháp In ấn An Khang Miền Nam",
+    "id": "C-1047",
+    "region": "Đồng Nai",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-03-17T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 6610000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Quốc Tế Group",
+    "id": "C-1048",
+    "region": "Bắc Ninh",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-03-21T21:00:00+00:00"
+  },
+  {
+    "credit_vnd": 418000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Tân Tiến Miền Nam",
+    "id": "C-1049",
+    "region": "Hà Nội",
+    "segment": "mid",
+    "status": "pending",
+    "updated_at": "2026-03-10T04:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1378000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Minh Phát Miền Trung",
+    "id": "C-1050",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-21T19:00:00+00:00"
+  },
+  {
+    "credit_vnd": 9254000000,
+    "display_name": "Công ty CP Giải pháp In ấn Ngọc Lan Miền Trung",
+    "id": "C-1051",
+    "region": "Đà Nẵng",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-24T16:00:00+00:00"
+  },
+  {
+    "credit_vnd": 154000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Ánh Dương Pro",
+    "id": "C-1052",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-15T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 140000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Cửu Long Miền Trung",
+    "id": "C-1053",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-23T02:00:00+00:00"
+  },
+  {
+    "credit_vnd": 267000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Nam Việt Pro",
+    "id": "C-1054",
+    "region": "Bình Dương",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-11T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 144000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Phúc Lộc Việt Nam",
+    "id": "C-1055",
+    "region": "Đồng Nai",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-14T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 261000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Cửu Long Miền Nam",
+    "id": "C-1056",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-27T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 4666000000,
+    "display_name": "Công ty CP Giải pháp In ấn Nhật Minh Tech",
+    "id": "C-1057",
+    "region": "Hà Nội",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-23T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 278000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Sao Mai Miền Trung",
+    "id": "C-1058",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-06T21:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1779000000,
+    "display_name": "Công ty CP Giải pháp In ấn Vĩnh Phát Việt Nam",
+    "id": "C-1059",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-26T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 85000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Trường Sơn Pro",
+    "id": "C-1060",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-04T05:00:00+00:00"
+  },
+  {
+    "credit_vnd": 8162000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Nam Việt Tech",
+    "id": "C-1061",
+    "region": "Cần Thơ",
+    "segment": "enterprise",
+    "status": "pending",
+    "updated_at": "2026-02-22T11:00:00+00:00"
+  },
+  {
+    "credit_vnd": 723000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Ngọc Lan Miền Trung",
+    "id": "C-1062",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-18T17:00:00+00:00"
+  },
+  {
+    "credit_vnd": 8426000000,
+    "display_name": "Công ty CP Giải pháp In ấn An Khang Tech",
+    "id": "C-1063",
+    "region": "Đồng Nai",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-03-14T19:00:00+00:00"
+  },
+  {
+    "credit_vnd": 976000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Thịnh Vượng Việt Nam",
+    "id": "C-1064",
+    "region": "Bắc Ninh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-13T03:00:00+00:00"
+  },
+  {
+    "credit_vnd": 148000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Bạch Đằng Miền Bắc",
+    "id": "C-1065",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-02-28T16:00:00+00:00"
+  },
+  {
+    "credit_vnd": 5652000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Lạc Việt Pro",
+    "id": "C-1066",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-03-10T05:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1720000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Đại Nam Pro",
+    "id": "C-1067",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-17T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 109000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Kim Cương Group",
+    "id": "C-1068",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-13T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 185000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Nam Việt Miền Trung",
+    "id": "C-1069",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-04T11:00:00+00:00"
+  },
+  {
+    "credit_vnd": 481000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Ánh Dương Miền Nam",
+    "id": "C-1070",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-04-07T19:00:00+00:00"
+  },
+  {
+    "credit_vnd": 6382000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Tràng An Miền Trung",
+    "id": "C-1071",
+    "region": "Đồng Nai",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-03-23T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 275000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Vĩnh Phát Việt Nam",
+    "id": "C-1072",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-07T21:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1687000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Phú Quý Plus",
+    "id": "C-1073",
+    "region": "Hà Nội",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-30T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 163000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Nam Việt Miền Trung",
+    "id": "C-1074",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-03T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1648000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Thịnh Vượng Tech",
+    "id": "C-1075",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-04-05T19:00:00+00:00"
+  },
+  {
+    "credit_vnd": 963000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Sài Gòn Việt Nam",
+    "id": "C-1076",
+    "region": "Hải Phòng",
+    "segment": "mid",
+    "status": "pending",
+    "updated_at": "2026-02-01T23:00:00+00:00"
+  },
+  {
+    "credit_vnd": 55000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị An Khang Tech",
+    "id": "C-1077",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-30T16:00:00+00:00"
+  },
+  {
+    "credit_vnd": 298000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Nhật Minh Tech",
+    "id": "C-1078",
+    "region": "Bình Dương",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-08T13:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1617000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Bình An Plus",
+    "id": "C-1079",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-29T02:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1146000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Đông Á Group",
+    "id": "C-1080",
+    "region": "Bắc Ninh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-25T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 162000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Phúc Lộc Miền Bắc",
+    "id": "C-1081",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-14T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 215000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Bình An Việt Nam",
+    "id": "C-1082",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-05T06:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1852000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Lạc Việt Việt Nam",
+    "id": "C-1083",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-02-18T18:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1597000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Đông Á Việt Nam",
+    "id": "C-1084",
+    "region": "Hải Phòng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-15T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1136000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Đông Á Tech",
+    "id": "C-1085",
+    "region": "Cần Thơ",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-20T22:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1180000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Ánh Dương Việt Nam",
+    "id": "C-1086",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-02-08T21:00:00+00:00"
+  },
+  {
+    "credit_vnd": 141000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Tâm Đức Miền Bắc",
+    "id": "C-1087",
+    "region": "Đồng Nai",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-01T09:00:00+00:00"
+  },
+  {
+    "credit_vnd": 592000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Kim Cương Việt Nam",
+    "id": "C-1088",
+    "region": "Bắc Ninh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-01T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1876000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Hồng Hà Miền Nam",
+    "id": "C-1089",
+    "region": "Hà Nội",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-11T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 98000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Sao Mai Miền Trung",
+    "id": "C-1090",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-03T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1301000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Vĩnh Phát Pro",
+    "id": "C-1091",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-04-06T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 630000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Minh Phát Việt Nam",
+    "id": "C-1092",
+    "region": "Hải Phòng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-30T15:00:00+00:00"
+  },
+  {
+    "credit_vnd": 688000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Trường Sơn Miền Trung",
+    "id": "C-1093",
+    "region": "Cần Thơ",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-04-08T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 3251000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Hoàng Gia Miền Nam",
+    "id": "C-1094",
+    "region": "Bình Dương",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-26T18:00:00+00:00"
+  },
+  {
+    "credit_vnd": 124000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Tân Tiến Miền Trung",
+    "id": "C-1095",
+    "region": "Đồng Nai",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-09T05:00:00+00:00"
+  },
+  {
+    "credit_vnd": 3017000000,
+    "display_name": "Công ty CP Giải pháp In ấn Khải Hoàn Việt Nam",
+    "id": "C-1096",
+    "region": "Bắc Ninh",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-25T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 80000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Bình An Miền Trung",
+    "id": "C-1097",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-20T13:00:00+00:00"
+  },
+  {
+    "credit_vnd": 134000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Nhật Minh Pro",
+    "id": "C-1098",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-27T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1014000000,
+    "display_name": "Công ty CP Giải pháp In ấn Sài Gòn Miền Bắc",
+    "id": "C-1099",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-31T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 2768000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Sài Gòn Group",
+    "id": "C-1100",
+    "region": "Hải Phòng",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-03-13T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 141000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Hải Đăng Pro",
+    "id": "C-1101",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-13T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1122000000,
+    "display_name": "Công ty CP Giải pháp In ấn Tân Tiến Tech",
+    "id": "C-1102",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-06T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 291000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Quốc Tế Plus",
+    "id": "C-1103",
+    "region": "Đồng Nai",
+    "segment": "sme",
+    "status": "pending",
+    "updated_at": "2026-01-17T03:00:00+00:00"
+  },
+  {
+    "credit_vnd": 371000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Kim Cương Tech",
+    "id": "C-1104",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-21T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1153000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Đông Á Việt Nam",
+    "id": "C-1105",
+    "region": "Hà Nội",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-05T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 271000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Hòa Bình Miền Trung",
+    "id": "C-1106",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-04T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 321000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Bạch Đằng Việt Nam",
+    "id": "C-1107",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-06T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 535000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Bình An Miền Bắc",
+    "id": "C-1108",
+    "region": "Hải Phòng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-24T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 215000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Ngọc Lan Pro",
+    "id": "C-1109",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-04T15:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1559000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Hồng Hà Miền Trung",
+    "id": "C-1110",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-01-15T11:00:00+00:00"
+  },
+  {
+    "credit_vnd": 160000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Mekong Pro",
+    "id": "C-1111",
+    "region": "Đồng Nai",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-01-21T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 192000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Mekong Miền Nam",
+    "id": "C-1112",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-11T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1741000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Ngọc Lan Plus",
+    "id": "C-1113",
+    "region": "Hà Nội",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-02T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 80000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Phú Quý Việt Nam",
+    "id": "C-1114",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-02-27T13:00:00+00:00"
+  },
+  {
+    "credit_vnd": 121000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Vĩnh Phát Việt Nam",
+    "id": "C-1115",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-23T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 53000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Sông Hồng Miền Trung",
+    "id": "C-1116",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-05T19:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1305000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Việt Hưng Miền Nam",
+    "id": "C-1117",
+    "region": "Cần Thơ",
+    "segment": "mid",
+    "status": "pending",
+    "updated_at": "2026-02-01T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1884000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Kim Cương Plus",
+    "id": "C-1118",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "pending",
+    "updated_at": "2026-02-18T22:00:00+00:00"
+  },
+  {
+    "credit_vnd": 275000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Tràng An Miền Nam",
+    "id": "C-1119",
+    "region": "Đồng Nai",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-17T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 165000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Đại Nam Miền Nam",
+    "id": "C-1120",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-23T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 314000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Minh Phát Miền Trung",
+    "id": "C-1121",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-02-20T03:00:00+00:00"
+  },
+  {
+    "credit_vnd": 51000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Nam Việt Việt Nam",
+    "id": "C-1122",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-09T13:00:00+00:00"
+  },
+  {
+    "credit_vnd": 292000000,
+    "display_name": "Công ty CP Giải pháp In ấn Bạch Đằng Plus",
+    "id": "C-1123",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-03-11T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 152000000,
+    "display_name": "Công ty CP Giải pháp In ấn Ánh Dương Việt Nam",
+    "id": "C-1124",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "pending",
+    "updated_at": "2026-02-24T15:00:00+00:00"
+  },
+  {
+    "credit_vnd": 241000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Hồng Hà Plus",
+    "id": "C-1125",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-02-11T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 575000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Mekong Pro",
+    "id": "C-1126",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-08T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 302000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Phú Quý Tech",
+    "id": "C-1127",
+    "region": "Đồng Nai",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-02T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 231000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Bình An Group",
+    "id": "C-1128",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-13T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1598000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Thiên Long Plus",
+    "id": "C-1129",
+    "region": "Hà Nội",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-07T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 520000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Cửu Long Group",
+    "id": "C-1130",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-23T11:00:00+00:00"
+  },
+  {
+    "credit_vnd": 4672000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Ánh Dương Pro",
+    "id": "C-1131",
+    "region": "Đà Nẵng",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-02-24T03:00:00+00:00"
+  },
+  {
+    "credit_vnd": 233000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Phú Quý Pro",
+    "id": "C-1132",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-05T18:00:00+00:00"
+  },
+  {
+    "credit_vnd": 682000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Ngọc Lan Group",
+    "id": "C-1133",
+    "region": "Cần Thơ",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-01-25T11:00:00+00:00"
+  },
+  {
+    "credit_vnd": 8086000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Vĩnh Phát Việt Nam",
+    "id": "C-1134",
+    "region": "Bình Dương",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-31T06:00:00+00:00"
+  },
+  {
+    "credit_vnd": 725000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Thiên Long Group",
+    "id": "C-1135",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-01-14T05:00:00+00:00"
+  },
+  {
+    "credit_vnd": 365000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Minh Phát Miền Trung",
+    "id": "C-1136",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-06T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 4830000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Phúc Lộc Miền Nam",
+    "id": "C-1137",
+    "region": "Hà Nội",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-15T17:00:00+00:00"
+  },
+  {
+    "credit_vnd": 105000000,
+    "display_name": "Công ty CP Giải pháp In ấn Hòa Bình Miền Bắc",
+    "id": "C-1138",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-03-28T22:00:00+00:00"
+  },
+  {
+    "credit_vnd": 741000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Sao Mai Miền Trung",
+    "id": "C-1139",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-14T18:00:00+00:00"
+  },
+  {
+    "credit_vnd": 347000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Tâm Đức Tech",
+    "id": "C-1140",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-19T13:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1355000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Nhật Minh Việt Nam",
+    "id": "C-1141",
+    "region": "Cần Thơ",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-20T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 710000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Bình An Group",
+    "id": "C-1142",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-01-23T17:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1678000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Sài Gòn Miền Nam",
+    "id": "C-1143",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-04-07T16:00:00+00:00"
+  },
+  {
+    "credit_vnd": 230000000,
+    "display_name": "Công ty CP Giải pháp In ấn Bạch Đằng Miền Bắc",
+    "id": "C-1144",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "pending",
+    "updated_at": "2026-04-05T18:00:00+00:00"
+  },
+  {
+    "credit_vnd": 227000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Ngọc Lan Miền Nam",
+    "id": "C-1145",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-22T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1115000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Khải Hoàn Plus",
+    "id": "C-1146",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-01-04T23:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1372000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Trường Sơn Group",
+    "id": "C-1147",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-16T15:00:00+00:00"
+  },
+  {
+    "credit_vnd": 322000000,
+    "display_name": "Công ty CP Giải pháp In ấn Vĩnh Phát Pro",
+    "id": "C-1148",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-19T23:00:00+00:00"
+  },
+  {
+    "credit_vnd": 91000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Minh Phát Miền Nam",
+    "id": "C-1149",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-04T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 231000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Nhật Minh Plus",
+    "id": "C-1150",
+    "region": "Bình Dương",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-04-08T02:00:00+00:00"
+  },
+  {
+    "credit_vnd": 932000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Tân Tiến Group",
+    "id": "C-1151",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-05T09:00:00+00:00"
+  },
+  {
+    "credit_vnd": 904000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Đại Nam Plus",
+    "id": "C-1152",
+    "region": "Bắc Ninh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-21T21:00:00+00:00"
+  },
+  {
+    "credit_vnd": 377000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Tràng An Miền Nam",
+    "id": "C-1153",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-18T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 79000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Đại Nam Plus",
+    "id": "C-1154",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-03T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 351000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Sông Hồng Miền Trung",
+    "id": "C-1155",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-01-06T15:00:00+00:00"
+  },
+  {
+    "credit_vnd": 296000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Đông Á Group",
+    "id": "C-1156",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-01-11T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 357000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Mekong Tech",
+    "id": "C-1157",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-16T11:00:00+00:00"
+  },
+  {
+    "credit_vnd": 601000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Hòa Bình Pro",
+    "id": "C-1158",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-01T13:00:00+00:00"
+  },
+  {
+    "credit_vnd": 401000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Tràng An Miền Trung",
+    "id": "C-1159",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-04T06:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1662000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Hưng Thịnh Tech",
+    "id": "C-1160",
+    "region": "Bắc Ninh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-08T13:00:00+00:00"
+  },
+  {
+    "credit_vnd": 296000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Sài Gòn Việt Nam",
+    "id": "C-1161",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-04T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 147000000,
+    "display_name": "Công ty CP Giải pháp In ấn Sài Gòn Miền Nam",
+    "id": "C-1162",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-30T22:00:00+00:00"
+  },
+  {
+    "credit_vnd": 154000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Lạc Việt Miền Nam",
+    "id": "C-1163",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-04T06:00:00+00:00"
+  },
+  {
+    "credit_vnd": 204000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Hải Đăng Group",
+    "id": "C-1164",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-11T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 270000000,
+    "display_name": "Công ty CP Giải pháp In ấn Hòa Bình Tech",
+    "id": "C-1165",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-10T18:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1038000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Quốc Tế Pro",
+    "id": "C-1166",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-01-10T23:00:00+00:00"
+  },
+  {
+    "credit_vnd": 367000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Lạc Việt Group",
+    "id": "C-1167",
+    "region": "Đồng Nai",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-18T18:00:00+00:00"
+  },
+  {
+    "credit_vnd": 166000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Thiên Long Tech",
+    "id": "C-1168",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-16T13:00:00+00:00"
+  },
+  {
+    "credit_vnd": 67000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Hòa Bình Pro",
+    "id": "C-1169",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-22T17:00:00+00:00"
+  },
+  {
+    "credit_vnd": 6650000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Bạch Đằng Miền Bắc",
+    "id": "C-1170",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-02-03T05:00:00+00:00"
+  },
+  {
+    "credit_vnd": 698000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Bình An Miền Nam",
+    "id": "C-1171",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-02T11:00:00+00:00"
+  },
+  {
+    "credit_vnd": 235000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Việt Hưng Miền Bắc",
+    "id": "C-1172",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-07T09:00:00+00:00"
+  },
+  {
+    "credit_vnd": 97000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính An Khang Miền Bắc",
+    "id": "C-1173",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-25T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 846000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Thịnh Vượng Miền Nam",
+    "id": "C-1174",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-28T03:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1352000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Hoàng Gia Miền Nam",
+    "id": "C-1175",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-07T04:00:00+00:00"
+  },
+  {
+    "credit_vnd": 312000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Hoàng Gia Tech",
+    "id": "C-1176",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-16T02:00:00+00:00"
+  },
+  {
+    "credit_vnd": 2494000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Bảo Minh Tech",
+    "id": "C-1177",
+    "region": "Hà Nội",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-03-25T15:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1621000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Nam Việt Miền Trung",
+    "id": "C-1178",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-18T19:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1664000000,
+    "display_name": "Công ty CP Giải pháp In ấn Minh Phát Group",
+    "id": "C-1179",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "pending",
+    "updated_at": "2026-03-20T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 64000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Đại Nam Pro",
+    "id": "C-1180",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-31T23:00:00+00:00"
+  },
+  {
+    "credit_vnd": 183000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Hưng Thịnh Tech",
+    "id": "C-1181",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "pending",
+    "updated_at": "2026-01-06T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 53000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Bạch Đằng Group",
+    "id": "C-1182",
+    "region": "Bình Dương",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-02-04T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1351000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Tràng An Miền Nam",
+    "id": "C-1183",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-09T19:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1070000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Ngọc Lan Việt Nam",
+    "id": "C-1184",
+    "region": "Bắc Ninh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-04-05T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 104000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Ngọc Lan Plus",
+    "id": "C-1185",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "pending",
+    "updated_at": "2026-02-12T22:00:00+00:00"
+  },
+  {
+    "credit_vnd": 733000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Ánh Dương Pro",
+    "id": "C-1186",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-16T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 4781000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Bạch Đằng Việt Nam",
+    "id": "C-1187",
+    "region": "Đà Nẵng",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-03-05T17:00:00+00:00"
+  },
+  {
+    "credit_vnd": 690000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Việt Hưng Group",
+    "id": "C-1188",
+    "region": "Hải Phòng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-02-06T09:00:00+00:00"
+  },
+  {
+    "credit_vnd": 9278000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Hải Đăng Tech",
+    "id": "C-1189",
+    "region": "Cần Thơ",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-20T09:00:00+00:00"
+  },
+  {
+    "credit_vnd": 781000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Phúc Lộc Miền Trung",
+    "id": "C-1190",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-29T20:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1231000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Phú Quý Tech",
+    "id": "C-1191",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-23T11:00:00+00:00"
+  },
+  {
+    "credit_vnd": 66000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Minh Phát Group",
+    "id": "C-1192",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-14T19:00:00+00:00"
+  },
+  {
+    "credit_vnd": 192000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Bình An Group",
+    "id": "C-1193",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-11T16:00:00+00:00"
+  },
+  {
+    "credit_vnd": 151000000,
+    "display_name": "Công ty CP Giải pháp In ấn Bạch Đằng Miền Trung",
+    "id": "C-1194",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-14T14:00:00+00:00"
+  },
+  {
+    "credit_vnd": 92000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Nam Việt Plus",
+    "id": "C-1195",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-11T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 832000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Cửu Long Việt Nam",
+    "id": "C-1196",
+    "region": "Hải Phòng",
+    "segment": "mid",
+    "status": "pending",
+    "updated_at": "2026-03-17T03:00:00+00:00"
+  },
+  {
+    "credit_vnd": 217000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Hải Đăng Việt Nam",
+    "id": "C-1197",
+    "region": "Cần Thơ",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-18T21:00:00+00:00"
+  },
+  {
+    "credit_vnd": 9027000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Tâm Đức Miền Nam",
+    "id": "C-1198",
+    "region": "Bình Dương",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-02-19T06:00:00+00:00"
+  },
+  {
+    "credit_vnd": 2942000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Tràng An Miền Bắc",
+    "id": "C-1199",
+    "region": "Đồng Nai",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-03-28T22:00:00+00:00"
+  },
+  {
+    "credit_vnd": 328000000,
+    "display_name": "Công ty CP Giải pháp In ấn Quốc Tế Việt Nam",
+    "id": "C-1200",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-17T17:00:00+00:00"
+  },
+  {
+    "credit_vnd": 64000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Hưng Thịnh Miền Bắc",
+    "id": "C-1201",
+    "region": "Hà Nội",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-16T02:00:00+00:00"
+  },
+  {
+    "credit_vnd": 377000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Hòa Bình Miền Bắc",
+    "id": "C-1202",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-04-03T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 274000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Ngọc Lan Tech",
+    "id": "C-1203",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "pending",
+    "updated_at": "2026-01-14T19:00:00+00:00"
+  },
+  {
+    "credit_vnd": 2316000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Thịnh Vượng Việt Nam",
+    "id": "C-1204",
+    "region": "Hải Phòng",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-02-11T03:00:00+00:00"
+  },
+  {
+    "credit_vnd": 485000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Tân Tiến Miền Trung",
+    "id": "C-1205",
+    "region": "Cần Thơ",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-01-23T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1587000000,
+    "display_name": "Công ty CP Giải pháp In ấn Tràng An Plus",
+    "id": "C-1206",
+    "region": "Bình Dương",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-04-04T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1476000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Tràng An Group",
+    "id": "C-1207",
+    "region": "Đồng Nai",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-04-09T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 235000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Việt Hưng Miền Nam",
+    "id": "C-1208",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-07T08:00:00+00:00"
+  },
+  {
+    "credit_vnd": 930000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Minh Phát Miền Bắc",
+    "id": "C-1209",
+    "region": "Hà Nội",
+    "segment": "mid",
+    "status": "paused",
+    "updated_at": "2026-03-31T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 964000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Trường Sơn Miền Nam",
+    "id": "C-1210",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-01-16T09:00:00+00:00"
+  },
+  {
+    "credit_vnd": 196000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Thành Đạt Group",
+    "id": "C-1211",
+    "region": "Đà Nẵng",
+    "segment": "sme",
+    "status": "paused",
+    "updated_at": "2026-02-26T09:00:00+00:00"
+  },
+  {
+    "credit_vnd": 440000000,
+    "display_name": "Công ty TNHH Thiết bị Văn phòng Tân Tiến Pro",
+    "id": "C-1212",
+    "region": "Hải Phòng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-15T05:00:00+00:00"
+  },
+  {
+    "credit_vnd": 458000000,
+    "display_name": "Công ty CP Dịch vụ Hành chính Hòa Bình Miền Nam",
+    "id": "C-1213",
+    "region": "Cần Thơ",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-25T12:00:00+00:00"
+  },
+  {
+    "credit_vnd": 79000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Vĩnh Phát Miền Trung",
+    "id": "C-1214",
+    "region": "Bình Dương",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-01-21T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 310000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Lạc Việt Plus",
+    "id": "C-1215",
+    "region": "Đồng Nai",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-03-28T01:00:00+00:00"
+  },
+  {
+    "credit_vnd": 249000000,
+    "display_name": "Công ty CP Giải pháp In ấn Ánh Dương Miền Bắc",
+    "id": "C-1216",
+    "region": "Bắc Ninh",
+    "segment": "sme",
+    "status": "pending",
+    "updated_at": "2026-01-13T10:00:00+00:00"
+  },
+  {
+    "credit_vnd": 419000000,
+    "display_name": "Công ty TNHH Thương mại & Văn phòng phẩm Hưng Thịnh Pro",
+    "id": "C-1217",
+    "region": "Hà Nội",
+    "segment": "mid",
+    "status": "pending",
+    "updated_at": "2026-01-07T00:00:00+00:00"
+  },
+  {
+    "credit_vnd": 2553000000,
+    "display_name": "Công ty CP Giải pháp In ấn Bảo Minh Việt Nam",
+    "id": "C-1218",
+    "region": "TP. Hồ Chí Minh",
+    "segment": "enterprise",
+    "status": "active",
+    "updated_at": "2026-01-07T21:00:00+00:00"
+  },
+  {
+    "credit_vnd": 1043000000,
+    "display_name": "Công ty TNHH Phân phối Thiết bị Thiên Long Tech",
+    "id": "C-1219",
+    "region": "Đà Nẵng",
+    "segment": "mid",
+    "status": "active",
+    "updated_at": "2026-03-10T07:00:00+00:00"
+  },
+  {
+    "credit_vnd": 378000000,
+    "display_name": "Công ty CP Công nghệ Văn phòng Thiên Long Group",
+    "id": "C-1220",
+    "region": "Hải Phòng",
+    "segment": "sme",
+    "status": "active",
+    "updated_at": "2026-02-28T15:00:00+00:00"
+  }
+]
