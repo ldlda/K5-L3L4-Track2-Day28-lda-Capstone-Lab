@@ -1,0 +1,23 @@
+NAME                           CPU %       MEM USAGE / LIMIT  MEM %
+vin-day28-agent-api-1          9.46%       104.5MB / 536.9MB  19.47%
+vin-day28-airflow-scheduler-1  23.76%      834.1MB / 1.468GB  56.82%
+vin-day28-airflow-webserver-1  4.37%       966.6MB / 1.468GB  65.84%
+vin-day28-clickhouse-1         5.73%       885.9MB / 1.573GB  56.33%
+vin-day28-connect-1            6.85%       583.9MB / 1.258GB  46.40%
+vin-day28-grafana-1            0.81%       182.4MB / 536.9MB  33.97%
+vin-day28-kafka-1              20.15%      423.3MB / 1.258GB  33.64%
+vin-day28-langfuse-web-1       2.51%       315.3MB / 1.258GB  25.06%
+vin-day28-langfuse-worker-1    3.53%       187MB / 1.049GB    17.84%
+vin-day28-litellm-1            6.41%       871.2MB / 1.573GB  55.39%
+vin-day28-mcp-actions-1        3.18%       49.25MB / 402.7MB  12.23%
+vin-day28-mcp-data-1           3.35%       52.29MB / 402.7MB  12.99%
+vin-day28-mcp-knowledge-1      3.43%       78.7MB / 402.7MB   19.55%
+vin-day28-minio-1              1.38%       220.7MB / 805.3MB  27.41%
+vin-day28-pipeline-1           2.04%       340.7MB / 1.573GB  21.66%
+vin-day28-postgres-1           3.24%       152.8MB / 1.074GB  14.23%
+vin-day28-prometheus-1         0.32%       86.62MB / 536.9MB  16.13%
+vin-day28-qdrant-1             0.10%       132.2MB / 1.074GB  12.32%
+vin-day28-redis-1              0.35%       17.17MB / 268.4MB  6.39%
+vin-day28-research-agent-1     3.19%       53.04MB / 402.7MB  13.17%
+vin-day28-sandbox-runner-1     3.18%       40.72MB / 402.7MB  10.11%
+vin-day28-vllm-embedding-1     4.59%       1.18GB / 1.573GB   75.02%

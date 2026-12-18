@@ -1,0 +1,9 @@
+# cp3-lakehouse.txt (captured at 2026-12-18T18:39:55.249528+00:00)
+
+replay idempotency: bronze rows before=2747, after=2747, rep1={'changed': False, 'rows': 0, 'quarantined': 0}, rep2={'changed': False, 'rows': 0, 'quarantined': 0}
+CDC update C-1002: gold_version 7 -> 8, credit_vnd=350000000
+contract violation (sme=999M): HTTP 422, gold_version stayed 8, detail={"detail":{"message":"Silver data contract failed","failed":[{"dataset":"accounts","check":"accounts_credit_within_segment_cap","description":"Hạn mức tín dụng không vượt trần phân khúc (sme<=400M, mid<=2B, enterprise<=10B)","violations":1,"passed":f
+after fix: gold_version -> 9
+CDC delete C-99999: after delete /facts/C-99999 -> HTTP 404
+Qdrant semantic search 'Ai được phê duyệt hạn mức tín dụng?': top_ids=['DOC-CREDIT-01', 'DOC-ORDER-05', 'DOC-CREDIT-02']
+Qdrant min_role filter: viewer get DOC-CREDIT-05 -> {'error': "Không tìm thấy tài liệu 'DOC-CREDIT-05' hoặc vai trò 'viewer' không có quyền xem."}; analyst -> OK

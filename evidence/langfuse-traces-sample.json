@@ -1,0 +1,29 @@
+{
+  "total": 3,
+  "traces": [
+    {
+      "id": "0735a4c0d15395ef8ec70d73172ea28e",
+      "name": "litellm-acompletion",
+      "sessionId": "analyst:5c5e44b31a03",
+      "userId": "analyst",
+      "timestamp": "2026-12-18T18:44:44.368Z",
+      "observations_count": 4
+    },
+    {
+      "id": "5475b68c38e940528b2d13b53292106a",
+      "name": "litellm-aembedding",
+      "sessionId": null,
+      "userId": null,
+      "timestamp": "2026-12-18T18:44:37.599Z",
+      "observations_count": 1
+    },
+    {
+      "id": "9482ae7691b3f3927a81470754185271",
+      "name": "litellm-acompletion",
+      "sessionId": "analyst:e6612cb83f77",
+      "userId": "analyst",
+      "timestamp": "2026-12-18T18:44:35.746Z",
+      "observations_count": 5
+    }
+  ]
+}

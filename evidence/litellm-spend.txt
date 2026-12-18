@@ -1,0 +1,14 @@
+# LiteLLM & Agent Metrics Snapshot (2026-12-18T18:45:20Z)
+sum(up) = 10
+day28_pipeline_gold_version = 15
+day28_pipeline_cdc_delay_seconds = 277.307590007782
+day28:agent_chat_availability:ratio_rate1h = 1
+day28:agent_chat_latency_p95:5m = 14.374999999999995
+sum(litellm_spend_metric_total) = 0.08486641999999998
+sum(litellm_input_tokens_metric_total) = 180592
+sum(litellm_output_tokens_metric_total) = 10182
+sum(litellm_proxy_total_requests_metric_total{status_code="200"}) = 127
+sum(day28_agent_chats_total) = 5
+sum(day28_agent_tool_denied_total) = 5
+sum(day28_sandbox_runs_total) = 6
+sum(day28_a2a_tasks_total) = 4

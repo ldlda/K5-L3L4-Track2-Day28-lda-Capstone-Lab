@@ -1,0 +1,11 @@
+# cp1-core.txt (captured at 2026-12-18T18:39:11.823945+00:00)
+
+pg_isready: /var/run/postgresql:5432 - accepting connections
+pgvector extension: vector
+qdrant without api-key: HTTP 401
+qdrant with api-key: HTTP 200 collections={'result': {'collections': [{'name': 'docs'}]}, 'status': 'ok', 'time': 3.24e-06}
+litellm /health/liveliness: HTTP 200
+litellm bad key: HTTP 401
+litellm chat alias 'llm': HTTP 200 reply='OK'
+litellm embed alias 'embed': HTTP 200 dim=384
+litellm /metrics/ has litellm_*: True (bytes=155469)

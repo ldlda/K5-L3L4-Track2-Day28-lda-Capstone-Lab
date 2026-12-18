@@ -1,36 +1,56 @@
-# Capstone Day 28 · Trợ lý dữ liệu nội bộ (repo học viên)
+# Capstone Day 28 · Trợ lý dữ liệu nội bộ (`vin-day28`)
 
-Nhóm 3–6 người dựng lại **toàn bộ** một nền tảng "trợ lý dữ liệu nội bộ" chạy bằng Docker Compose trên laptop, rồi nộp **link repo công khai** lên LMS.
-
-> Repo này **không chứa code chạy được**. Chỉ có đặc tả, pseudo code, hướng dẫn, bộ test chấp nhận (mô tả) và rubric. Compose, Dockerfile, SQL, Python, YAML cấu hình: nhóm tự viết.
-
-## Bài toán
-
-Một nhà phân phối thiết bị văn phòng cần trợ lý trả lời bằng tiếng Việt về khách hàng, đơn hàng, hạn mức tín dụng và chính sách nội bộ; được phép đề xuất **nâng hạn mức** nhưng chỉ ghi vào ERP sau khi người có quyền duyệt. Mọi câu trả lời phải đi qua dữ liệu thật của hệ thống (CRM/ERP -> CDC -> lakehouse Gold), có phân quyền, có vết (trace) và đo được (metrics).
-
-## Hệ thống cần dựng (22 container, ~9 GiB RAM đo thực tế)
-
-```
-Postgres(CRM,ERP) --Debezium--> Kafka --> Bronze -> Silver -> [contract] -> Gold -> publish   (Delta trên MinIO, Airflow điều phối)
-Tài liệu chính sách --> embed (LiteLLM -> vLLM embedding) --> Qdrant (lọc theo vai trò)
-Agent API (FastAPI + LangChain/LangGraph, nhớ hội thoại trong Postgres, duyệt người trước khi ghi)
-   -> LiteLLM gateway (alias `llm` -> nhà cung cấp mô hình của nhóm: OpenRouter, OpenAI, Anthropic...) -> 3 MCP server (data / knowledge / actions) -> Postgres, Gold, Qdrant
-   -> sandbox-runner (chạy Python lạ, không mạng) ; research-agent (A2A)
-Prometheus + Grafana (SLO) ; Langfuse (+ClickHouse, Redis) trace
-```
+Nền tảng **Trợ lý dữ liệu nội bộ tiếng Việt** chạy hoàn chỉnh bằng Docker Compose (22 container chạy thường trực + 1 container `register-cdc` chạy một lần), kết nối dữ liệu thật Postgres (CRM/ERP) -> Debezium CDC -> Kafka -> Lakehouse Delta (Bronze/Silver/Contract/Gold/Publish trên RustFS/MinIO, điều phối bởi Airflow) -> Qdrant (embed offline 384 chiều qua LiteLLM) -> 3 MCP server -> Agent API (LangGraph + PostgresSaver + HITL + RBAC 2 lớp) -> Sandbox cứng hóa + Research Agent (A2A) -> Prometheus/Grafana/Langfuse.
 
 ![Tổng quan kiến trúc](assets/diagrams/overview.png)
 
-## Đọc theo thứ tự
+## Chạy từ máy trống (<= 10 lệnh)
 
-1. [guides/00-SETUP-LAPTOP.md](guides/00-SETUP-LAPTOP.md) : máy, Docker, API key mô hình của nhóm, chia vai
-2. [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/SERVICES.md](docs/SERVICES.md) : kiến trúc, danh sách service, cổng, phiên bản
-3. [docs/DATA-SPEC.md](docs/DATA-SPEC.md), [docs/API-SPEC.md](docs/API-SPEC.md) : dữ liệu và hợp đồng API
-4. [guides/PHASES.md](guides/PHASES.md) : 7 chặng với checkpoint tự kiểm
-5. [pseudocode/](pseudocode/) : thuật toán từng thành phần (không phải code để chép)
-6. [tests/ACCEPTANCE.md](tests/ACCEPTANCE.md) : 10 case chấp nhận + cách giảng viên chấm
-7. [RUBRIC.md](RUBRIC.md), [SUBMISSION.md](SUBMISSION.md), [TROUBLESHOOTING.md](TROUBLESHOOTING.md)
+```bash
+# 1. Clone repo và tạo .llm.env (chmod 600, KHÔNG commit) với API key của bạn
+git clone https://github.com/ldlda/K5-L3L4-Track2-Day28-lda-Capstone-Lab.git && cd K5-L3L4-Track2-Day28-lda-Capstone-Lab
+cat <<'EOF' > .llm.env
+LLM_MODEL=openrouter/anthropic/claude-haiku-4.5
+LLM_API_KEY=<YOUR_API_KEY>
+LLM_API_BASE=
+EOF
+chmod 600 .llm.env
 
-## Quy trình làm việc
+# 2. Dựng toàn bộ hệ thống (tự sinh .env, tải model embedding offline, build & khởi động 22 container, nạp dữ liệu & pipeline)
+make up
 
-Một người tạo repo công khai của nhóm từ repo này (Use this template / fork), mời các bạn còn lại. Mỗi vai một nhánh, hợp nhất bằng Pull Request có review chéo (lịch sử commit là bằng chứng đóng góp). Điền [TEAM.md](TEAM.md). Không commit bí mật (`.env`, khóa mô hình): repo công khai, lộ khóa là bị trừ điểm nặng và khóa bị thu hồi.
+# 3. Kiểm tra từng chặng CP1–CP6 và chạy bộ test chấp nhận 10 case
+make verify
+make test
+
+# 4. Xem trạng thái / dừng / dọn sạch
+make status
+make stop
+make down
+```
+
+## Bảng cổng (`127.0.0.1` only)
+
+| Service | Cổng host (`127.0.0.1`) | Vai trò |
+|---|---|---|
+| `agent-api` | `28101` | FastAPI Agent (LangGraph, HITL, JWT, `/chat`, `/tools/call`) |
+| `airflow-webserver` | `28102` | Airflow 2.11 (DAG `vin_cdc_lakehouse` & `vin_documents_qdrant`) |
+| `minio` (RustFS S3) | `28103` / `28104` | S3 API / Console (`lake`, `artifacts`, `langfuse`) |
+| `grafana` | `28105` | Dashboard 14 panel (`vin-day28-overview`) |
+| `prometheus` | `28106` | 10/10 targets + SLO recording & alert rules |
+| `qdrant` | `28107` | Vector DB `docs` (384-dim cosine, API key, lọc `min_role`) |
+| `litellm` | `28108` | LLM Gateway (`llm`, `embed`, `/mcp`, `/metrics/`, virtual keys) |
+| `langfuse-web` | `28109` | Trace LLM + Agent (nối trace bằng `traceparent`) |
+| `research-agent` | `28111` | A2A Policy Research Agent (`/.well-known/agent-card.json`) |
+| `mcp-data` | `28112` | MCP read-only CRM, ERP, Gold, Lineage |
+| `mcp-knowledge` | `28113` | MCP semantic search & document lookup |
+| `mcp-actions` | `28114` | MCP idempotent `create_credit_request` (analyst/admin) |
+| `connect` | `28115` | Debezium PostgreSQL CDC Connect |
+| `pipeline` | `28116` | FastAPI Lakehouse & Documents Pipeline |
+
+## Thành viên và tài liệu nộp
+
+- **Thành viên**: Lương Đức Anh (`2A202603931`, `@ldlda`) — xem [TEAM.md](TEAM.md).
+- **Báo cáo chi tiết**: [submission/REPORT.md](submission/REPORT.md).
+- **Định nghĩa chỉ số Gold**: [docs/DATA-DEFINITIONS.md](docs/DATA-DEFINITIONS.md).
+- **Bằng chứng CP1–CP7**: thư mục [evidence/](evidence/).

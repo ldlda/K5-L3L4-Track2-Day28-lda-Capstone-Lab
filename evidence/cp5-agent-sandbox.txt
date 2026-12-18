@@ -1,0 +1,12 @@
+# cp5-agent-sandbox.txt (captured at 2026-12-18T18:39:58.865775+00:00)
+
+sandbox probe: {'kernel': '6.12.0-208.112.5.3.el9uek.aarch64', 'runtime': 'runsc', 'image': 'python:3.12-slim'}
+sandbox math test (sum 1..100): exit_code=0 stdout='5050' runtime=oci
+sandbox network test (must fail): exit_code=1 stderr=Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/urllib/request.py", line 1357, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/usr/local/lib/python3.12/http/clien
+sandbox read-only rootfs test (must fail): exit_code=1 stderr=Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+OSError: [Errno 30] Read-only file system: '/etc/test_ro'
+

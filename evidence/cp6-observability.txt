@@ -1,0 +1,7 @@
+# cp6-observability.txt (captured at 2026-12-18T18:40:10.921798+00:00)
+
+prometheus active targets UP (10/10): ['agent-api', 'litellm', 'mcp-actions', 'mcp-data', 'mcp-knowledge', 'pipeline', 'prometheus', 'qdrant', 'research-agent', 'sandbox-runner']
+prometheus down targets: []
+prometheus rule groups loaded: ['vin-day28-alerts', 'vin-day28-recording']
+grafana dashboard uid=vin-day28-overview panels=14
+langfuse health: {'status': 'OK', 'version': '3.50.0'}

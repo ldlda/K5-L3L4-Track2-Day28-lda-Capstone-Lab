@@ -1,0 +1,8 @@
+# cp4-gateway-mcp-a2a.txt (captured at 2026-12-18T18:39:55.392990+00:00)
+
+viewer /tools/call read_erp: HTTP 403
+viewer direct mcp-data read_erp: {"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"Error executing tool read_erp: 403 Forbidden: role 'viewer' cannot call 'read_erp'"}],"isError":true}}
+idempotent create_credit_request #1: {'request_id': 'R-641106', 'account_id': 'C-1002', 'requested_vnd': 110000000, 'status': 'submitted', 'created': True, 'idempotent_replay': False}
+idempotent create_credit_request #2: {'request_id': 'R-641106', 'account_id': 'C-1002', 'requested_vnd': 110000000, 'status': 'submitted', 'created': False, 'idempotent_replay': True}
+A2A agent card public: HTTP 200 name=Vin Day28 Policy Research Agent
+A2A POST without token: HTTP 401

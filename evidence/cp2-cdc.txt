@@ -1,0 +1,7 @@
+# cp2-cdc.txt (captured at 2026-12-18T18:39:15.260958+00:00)
+
+deterministic run 1: Generated seed=282026: accounts=220, orders=2200, credit_requests=320, documents=44, sha256=b55fc5771f7389fd570db71a46a835bbf9e12f2bf4971d1db0ad3fc0e8c0a27c
+deterministic run 2: Generated seed=282026: accounts=220, orders=2200, credit_requests=320, documents=44, sha256=b55fc5771f7389fd570db71a46a835bbf9e12f2bf4971d1db0ad3fc0e8c0a27c
+pg counts (accounts|orders|credit_requests): 220|2200|322
+debezium status: {"name": "vin-pg-cdc", "connector": {"state": "RUNNING", "worker_id": "10.89.9.17:8083"}, "tasks": [{"id": 0, "state": "RUNNING", "worker_id": "10.89.9.17:8083"}], "type": "source"}
+kafka vin.* topics: ['vin.crm.accounts', 'vin.erp.credit_requests', 'vin.erp.orders']

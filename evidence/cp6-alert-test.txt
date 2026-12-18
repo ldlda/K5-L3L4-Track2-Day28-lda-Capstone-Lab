@@ -1,0 +1,35 @@
+# CP6 Alert Trigger Test (2026-12-18T18:45:30Z)
+1) Stopping pipeline container...
+2) Waiting 75s for ScrapeDown alert (for: 1m)...
+3) Active Prometheus alerts while pipeline stopped:
+[
+  {
+    "alertname": "PipelineStalled",
+    "job": null,
+    "state": "firing"
+  },
+  {
+    "alertname": "PipelineErrors",
+    "job": null,
+    "state": "firing"
+  },
+  {
+    "alertname": "ScrapeDown",
+    "job": "pipeline",
+    "state": "firing"
+  }
+]
+4) Restarting pipeline container...
+5) Active Prometheus alerts after pipeline recovery:
+[
+  {
+    "alertname": "PipelineStalled",
+    "job": null,
+    "state": "firing"
+  },
+  {
+    "alertname": "PipelineErrors",
+    "job": null,
+    "state": "firing"
+  }
+]
